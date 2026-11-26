@@ -134,6 +134,16 @@ appear in score/continuum panels but not in discrete program-assignment panels.
 
 ### `figure_pericyte_layer` — Pericyte localization reframed as a functional continuum
 
+#### Manuscript legend (submission version, 2026-10-06)
+
+Concise legend with donor *n*, tests, interval definitions and significance thresholds. The longer working legend that follows is retained as the analysis record.
+
+**Figure X. AGTR1 marks the pericyte compartment, and pericyte subclusters are organized along a basement membrane axis.**
+
+**A,** UMAP of 11,680 pericytes from 194 donors, colored by six stable subclusters (P0–P5). **B,** *AGTR1* expression (log) on the same embedding. **C,** Dominant state program per cell (vascular-stabilizing, basement membrane, activated/migratory). **D,** *AGTR1* across subclusters under four measurement lenses (raw expression, binary detection, scVI-denoised, and a negative binomial count model with library-size offset), shown as marginal means centered within lens ±SE. All lenses were fit to the same 214 donor × subcluster pseudobulk units (95 donors) with a linear mixed model (subcluster + sequencing depth; donor and study random intercepts); the count model used a negative binomial GLMM. Pairwise subcluster contrasts were Benjamini–Hochberg (BH) adjusted; P4 (13 donors) and P5 (4 donors; asterisks) were too small to support contrasts. **E,** Diffusion pseudotime on the same embedding (ordering reflects transcriptional similarity, not time). **F,** Spearman correlation (ρ) between donor-mean score and pseudotime for each program score and for raw and denoised *AGTR1* (194 donors). Orange indicates two-sided *P*<0.05 (unadjusted); gray, n.s. BM indicates basement membrane.
+
+#### Working legend (analysis record)
+
 **Figure.** Integration of AGTR1 localization with pericyte functional state on a single shared
 UMAP embedding (the embedding learned in the localization analysis and reused unchanged for state
 discovery and trajectory, so all overlays share coordinates and cells; *n* = 11,680 pericytes).
@@ -178,6 +188,16 @@ it is a compartment label not a state marker (D), and how the compartment is org
 basement-membrane axis (E–F).
 
 ### `figure_ccc_nichenet` — Niche signaling drives pericyte target programs
+
+#### Manuscript legend (submission version, 2026-10-06)
+
+Concise legend with donor *n*, tests, interval definitions and significance thresholds. The longer working legend that follows is retained as the analysis record.
+
+**Figure X. Niche ligands predicted to signal to pericytes track the pericyte injury-response program.**
+
+**A,** NicheNet ligand-activity ranking (top 15 ligands; three non-ligand prior-network entries, COPA, MMP14 and SIRPB2, excluded) for the pericyte target-gene program. Bars show corrected area under the precision–recall curve (AUPR); TGF-β family ligands are orange. **B,** Regulatory potential of prioritized ligands (rows) for their top predicted pericyte target genes (columns). **C,** Fraction of cells expressing each prioritized ligand across niche sender cell types (dot size and color). **D,** Donor-level association between the sender ligand-composite score and the whole-pericyte injury-response score (105 donors), each residualized on dataset and disease group. Points are donors; line and shading show the fitted linear regression and 95% confidence interval. The adjusted coefficient (β = 0.50, *P* = 0.001) is from an ordinary least-squares model (pericyte response ~ ligand score + dataset + disease group); two-sided *P*<0.05 was considered significant. Ligand activity (A–B) is a prediction from prior networks and carries no test.
+
+#### Working legend (analysis record)
 
 **Figure.** Cell–cell communication and ligand–target inference identify the niche signals
 received by lung pericytes. **(A)** NicheNet ligand-activity ranking (top 15 ligands, after
@@ -305,6 +325,16 @@ subcluster→program merge and the program grouping are legible. Cluster→progr
 the canonical `state_program_map.tsv` used throughout the analysis.
 
 ### `figure_ras_circuit` (Figure 5) — The pulmonary renin–angiotensin system is assembled across cells, and the pericyte *response* couples to matrix and neighbours
+
+#### Manuscript legend (submission version, 2026-10-06)
+
+Concise legend with donor *n*, tests, interval definitions and significance thresholds. The longer working legend that follows is retained as the analysis record.
+
+**Figure 5. The lung renin–angiotensin system is distributed across cell types, and the pericyte response couples to matrix remodeling and neighboring cells.**
+
+**A,** Circuit drawn as a directed acyclic graph (DAG) and annotated from the data (22 cell types). Arrowheads denote promoting links and bars antagonistic links (prior biology, not estimates); line style denotes evidence: solid, supported donor-level estimate; dotted, tested and null; gray, biochemical conversion (latent peptide); dashed green, ligand–receptor inference; vermillion, estimate opposite to the prior sign. Edge labels are donor-level estimates (partial Spearman ρ or regression β). Ang I, Ang II and Ang-(1–7) are latent nodes because no cell type carries more than one circuit step at the 0.05 detection threshold. **B,** Pericyte airspace score decomposed into four constituent similarities (AT1, AT2, aerocyte and general capillary endothelium) and regressed on donor pericyte *AGTR1* (89 donors, 18 studies; mixed model with study random intercept; compartment × *AGTR1* interaction by likelihood-ratio test). Gray bands show the range of 177 expression-matched control genes. **C,** Donor-level partial Spearman correlations along DAG edges (105 pericyte-bearing donors), each node residualized on sequencing depth with study as a random intercept. Bars are 95% donor-bootstrap intervals. Edge *P* values are BH adjusted; null edges are those with BH-adjusted *P*≥0.05. **D,** AT1R-response programme versus *AGTR1* (count-model and denoised lenses; 95 donors, 214 donor × subcluster units) and versus pseudotime (donor-level Spearman ρ, two-sided Wilcoxon signed-rank test, 69 donors). Observed estimates are compared with the distribution from expression-matched control gene panels (empirical *P*). **E,** Basement membrane minus fibrillar contrast versus the AT1R-response programme (donor × subcluster mixed model with donor and study random intercepts, depth-adjusted; 95 donors) and its decomposition into fibrillar and basement membrane components. Within-donor association: median ρ with two-sided Wilcoxon signed-rank test (69 donors). **F,** Pericyte outgoing versus incoming supported LIANA edges in healthy donors, and top ligands from NicheNet with the pericyte as sender (permutation *z* against 1,000 matched target sets; each receiver on its own *z* axis). Donor-level validation of ligand composites used regression with study adjustment (40–99 donors per receiver; BH adjusted). Unless stated, BH-adjusted *P*<0.05 was considered significant. Ang II is not measured; panel C is consistent with, but does not demonstrate, mediation. The response signature is a reference programme derived from mouse heart pericytes (E-MTAB-8810; n = 4 AngII versus n = 4 vehicle). BM, basement membrane; CI, confidence interval; DAG, directed acyclic graph.
+
+#### Working legend (analysis record)
 
 **Figure 5.** A biology-constrained account of where the lung renin–angiotensin system is
 assembled and what the pericyte does downstream of it. **(A)** The circuit drawn as a
@@ -884,6 +914,20 @@ loss or its losartan rescue.
 Source: `cross_species/_h/04.species_comparability.py`.
 
 ### `figure_basement_membrane` — Pericytes build basement membrane, not interstitial collagen
+
+#### Manuscript legend (submission version, 2026-10-06)
+
+The concise legend below carries the donor *n*, statistical tests, interval definitions and
+significance thresholds. The longer working legend that follows it is retained as the
+analysis record.
+
+**Figure X. Distinct basement membrane and fibrillar collagen transcriptional programs across lung cell populations and pericyte states.**
+
+**A and B,** Dot plots of basement membrane genes (A), fibrillar collagens (types I/III and V/XI), and ambient RNA tracers (B). Dot size indicates the fraction of donor × cell-type pseudobulk units with detectable expression; color represents model-estimated mean expression, z-scored within gene across 22 cell types and clipped at the 98th percentile of absolute z-scores. Scales are shared across panels (2,329 units from 220 healthy donors; ≥5 cells/unit). **C,** Log₂ ratio of pericyte expression to the next-highest cell type, with pericyte expression rank among 22 cell types indicated (#). Estimates are descriptive. **D,** Cell-type differences between basement membrane and fibrillar I/III scores (within-panel z-score difference). Points indicate estimated marginal means and bars indicate 95% confidence intervals (CIs; 220 donors). **E,** Within-unit COL1A1−COL1A2 expression differences (log1p CP10K). Small points represent individual pseudobulk units; large points and bars indicate estimated marginal means and 95% CIs (1,270 units from 169 donors; 49 pericyte units). Zero indicates balanced expression. **F,** Left, estimated pericyte expression above the pooled endothelial/macrophage ambient RNA reference (1,054 units; 200 donors). Right, association of pericyte expression with donor-specific ambient RNA burden (off-lineage tracer z-score), adjusted for corresponding fibroblast expression, fibroblast fraction, and sequencing depth (47 donors). Points and bars indicate estimates and 95% CIs (±1.96 SE). **G,** Per-donor Spearman correlations (ρ) between pericyte pseudotime and transcriptional scores (69 donors with ≥20 pericytes). Gray points represent donors, red points indicate medians, and violins show distributions. **H,** Relative enrichment of functional transcriptional signatures across pericyte clusters (0–5), based on cluster means of cell-level z-scores (11,680 pericytes). Asterisks identify the highest-scoring signature per cluster; analysis is descriptive.
+
+**Statistical analysis:** Panels D, E, and F (left) used linear mixed-effects models adjusted for sequencing depth, with donor and study random intercepts; D and E report estimated marginal means and 95% CIs (Satterthwaite degrees of freedom). Panel F (right) used a study-random-intercept model. Panel G used two-sided, one-sample Wilcoxon signed-rank tests against zero. Benjamini–Hochberg correction was applied across genes or contrasts within each panel; adjusted *P*<0.05 was considered significant. In G, `*`*P*<0.05, `**`*P*<0.01, `***`*P*<0.001; n.s., *P*≥0.05. Pseudobulk analyses (A–F) used healthy donors. BM indicates basement membrane; CP10K, counts per 10,000; and EC, endothelial cell.
+
+#### Working legend (analysis record)
 
 **Figure.** Lung pericytes selectively express a collagen-IV/nidogen/laminin-γ3 basement-membrane
 (BM) module and, on the same units, sit below every fibroblast population for the fibril-forming
