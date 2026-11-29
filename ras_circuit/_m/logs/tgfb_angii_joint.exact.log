@@ -1,0 +1,428 @@
+units: 214 from 95 donors, 19 studies
+Key: <outcome>
+                      outcome   estimate        ref
+                       <char>      <num>      <num>
+1:  basement_membrane_score_z  0.0981472  0.0981472
+2:             bm_minus_fib_z -0.5149665 -0.5149665
+3:          bm_minus_fibecm_z -0.5433864 -0.5433864
+4: fibrillar_collagen_score_z  0.4728660  0.4728660
+             outcome   estimate         SE      p_value   null_mean    null_sd
+              <char>      <num>      <num>        <num>       <num>      <num>
+1:    progeny_TGFb_z 0.39752564 0.06200275 1.084657e-09 -0.03325245 0.02984298
+2:        tf_SMAD2_z 0.40012155 0.06174803 6.386765e-10  0.11492543 0.03912928
+3:        tf_SMAD3_z 0.60788443 0.04969723 3.933245e-26  0.20342506 0.03803216
+4: tgfb_smad_score_z 0.08621796 0.07545694 2.544948e-01 -0.11419895 0.05302788
+5:  tgfb_ieg_score_z 0.18102878 0.07450818 1.604133e-02 -0.01729985 0.04872596
+         p_emp unit_spearman_rho
+         <num>             <num>
+1: 0.000999001        0.52247869
+2: 0.000999001        0.47915474
+3: 0.000999001        0.70905106
+4: 0.000999001        0.01859311
+5: 0.000999001        0.24397159
+              readout                  term   estimate         SE      p_value
+               <char>                <char>      <num>      <num>        <num>
+ 1:    progeny_TGFb_z at1r_response_score_z -0.5225638 0.07334425 2.130286e-11
+ 2:    progeny_TGFb_z        progeny_TGFb_z  0.0191803 0.07417140 7.962049e-01
+ 3:        tf_SMAD2_z at1r_response_score_z -0.6089857 0.06998139 9.579530e-16
+ 4:        tf_SMAD2_z            tf_SMAD2_z  0.1591364 0.07160132 2.731371e-02
+ 5:        tf_SMAD3_z at1r_response_score_z -0.3935663 0.08688426 1.001914e-05
+ 6:        tf_SMAD3_z            tf_SMAD3_z -0.1997524 0.09205830 3.115175e-02
+ 7: tgfb_smad_score_z at1r_response_score_z -0.5007637 0.06577267 1.419049e-12
+ 8: tgfb_smad_score_z     tgfb_smad_score_z -0.1861361 0.05799844 1.543009e-03
+ 9:  tgfb_ieg_score_z at1r_response_score_z -0.5347892 0.06767192 2.743381e-13
+10:  tgfb_ieg_score_z      tgfb_ieg_score_z  0.1078701 0.06139040 8.036198e-02
+      null_mean       p_emp
+          <num>       <num>
+ 1: -0.11807708 0.000999001
+ 2:          NA          NA
+ 3: -0.09262980 0.000999001
+ 4:          NA          NA
+ 5: -0.01674174 0.000999001
+ 6:          NA          NA
+ 7: -0.13777732 0.000999001
+ 8:          NA          NA
+ 9: -0.10594821 0.000999001
+10:          NA          NA
+                   ccc_group n_units ligand mean_expr eligible rank_eligible
+                      <char>   <int> <char>     <num>   <lgcl>         <int>
+1:       Classical monocytes     339  TGFB1 1.1997932     TRUE             1
+2:  Interstitial macrophages     344  TGFB1 1.1648349     TRUE             2
+3:                       DC2     353  TGFB1 1.1505868     TRUE             3
+4:                       AT1     196  TGFB2 0.6361078     TRUE             1
+5:              Lymphatic EC     203  TGFB2 0.5335155     TRUE             2
+6:     EC aerocyte capillary     137  TGFB2 0.4096071     TRUE             3
+7: Peribronchial fibroblasts     133  TGFB3 0.5978513     TRUE             1
+8:   Adventitial fibroblasts     184  TGFB3 0.3868130     TRUE             2
+9:    Vascular smooth muscle     168  TGFB3 0.3711237     TRUE             3
+   selected
+     <lgcl>
+1:     TRUE
+2:     TRUE
+3:     TRUE
+4:     TRUE
+5:     TRUE
+6:     TRUE
+7:     TRUE
+8:     TRUE
+9:     TRUE
+response / TGF-beta activity nodes: EXACT (cell-level means from the response metadata, as 07)
+pericyte score nodes: 89 donors (>= 10 pericytes); unit coverage of their cells: median 94%, min 57%
+Key: <from, to>
+                  from                  to rho_local  rho_07  diff n_local
+                <char>              <char>     <num>   <num> <num>   <int>
+ 1:   AGT_source_index        BM_minus_FIB   -0.0960 -0.0960     0      82
+ 2:   AGT_source_index          Peri_AGTR1   -0.1595 -0.1595     0      97
+ 3:   AGT_source_index  Peri_AT1R_response    0.2868  0.2868     0      79
+ 4:       BM_minus_FIB          EC_readout    0.1393  0.1393     0      84
+ 5:          Mast_CMA1        BM_minus_FIB   -0.1199 -0.1199     0      66
+ 6:          Peri_ACE2  Peri_AT1R_response    0.2986  0.2986     0      79
+ 7:         Peri_AGTR1  Peri_AT1R_response    0.0170  0.0170     0      79
+ 8: Peri_AT1R_response        BM_minus_FIB   -0.5260 -0.5260     0      89
+ 9: Peri_AT1R_response          EC_readout    0.3298  0.3298     0      84
+10: Peri_AT1R_response activated_migratory    0.5280  0.5280     0      89
+11: Peri_AT1R_response         contractile    0.2431  0.2431     0      89
+12: Peri_AT1R_response        inflammatory    0.2399  0.2399     0      89
+13:           VSMC_AGT          Peri_AGTR1    0.0127  0.0127     0      94
+14:   processing_index          EC_readout    0.0617  0.0617     0      83
+15:   processing_index  Peri_AT1R_response    0.3022  0.3022     0      79
+     n_07
+    <int>
+ 1:    82
+ 2:    97
+ 3:    79
+ 4:    84
+ 5:    66
+ 6:    79
+ 7:    79
+ 8:    89
+ 9:    84
+10:    89
+11:    89
+12:    89
+13:    94
+14:    83
+15:    79
+                                     family               from
+                                     <char>             <char>
+ 1:                 supply_to_tgfb_activity         Peri_TGFB1
+ 2:                 supply_to_tgfb_activity         Peri_TGFB1
+ 3:                 supply_to_tgfb_activity         Peri_TGFB1
+ 4:                 supply_to_tgfb_activity         Peri_TGFB2
+ 5:                 supply_to_tgfb_activity         Peri_TGFB2
+ 6:                 supply_to_tgfb_activity         Peri_TGFB2
+ 7:                 supply_to_tgfb_activity         Peri_TGFB3
+ 8:                 supply_to_tgfb_activity         Peri_TGFB3
+ 9:                 supply_to_tgfb_activity         Peri_TGFB3
+10:                 supply_to_tgfb_activity TGFB1_supply_index
+11:                 supply_to_tgfb_activity TGFB1_supply_index
+12:                 supply_to_tgfb_activity TGFB1_supply_index
+13:                 supply_to_tgfb_activity TGFB2_supply_index
+14:                 supply_to_tgfb_activity TGFB2_supply_index
+15:                 supply_to_tgfb_activity TGFB2_supply_index
+16:                 supply_to_tgfb_activity TGFB3_supply_index
+17:                 supply_to_tgfb_activity TGFB3_supply_index
+18:                 supply_to_tgfb_activity TGFB3_supply_index
+19:                 supply_to_tgfb_activity  TGFB_supply_index
+20:                 supply_to_tgfb_activity  TGFB_supply_index
+21:                 supply_to_tgfb_activity  TGFB_supply_index
+22:                supply_to_angII_response         Peri_TGFB1
+23:                supply_to_angII_response         Peri_TGFB2
+24:                supply_to_angII_response         Peri_TGFB3
+25:                supply_to_angII_response TGFB1_supply_index
+26:                supply_to_angII_response TGFB2_supply_index
+27:                supply_to_angII_response TGFB3_supply_index
+28:                supply_to_angII_response  TGFB_supply_index
+29:      supply_to_angII_response_given_RAS         Peri_TGFB1
+30:      supply_to_angII_response_given_RAS         Peri_TGFB2
+31:      supply_to_angII_response_given_RAS         Peri_TGFB3
+32:      supply_to_angII_response_given_RAS TGFB1_supply_index
+33:      supply_to_angII_response_given_RAS TGFB2_supply_index
+34:      supply_to_angII_response_given_RAS TGFB3_supply_index
+35:      supply_to_angII_response_given_RAS  TGFB_supply_index
+36: RAS_to_angII_response_given_TGFB_supply   AGT_source_index
+37: RAS_to_angII_response_given_TGFB_supply   processing_index
+38:                        supply_to_matrix         Peri_TGFB1
+39:                        supply_to_matrix         Peri_TGFB1
+40:                        supply_to_matrix         Peri_TGFB1
+41:                        supply_to_matrix         Peri_TGFB2
+42:                        supply_to_matrix         Peri_TGFB2
+43:                        supply_to_matrix         Peri_TGFB2
+44:                        supply_to_matrix         Peri_TGFB3
+45:                        supply_to_matrix         Peri_TGFB3
+46:                        supply_to_matrix         Peri_TGFB3
+47:                        supply_to_matrix TGFB1_supply_index
+48:                        supply_to_matrix TGFB1_supply_index
+49:                        supply_to_matrix TGFB1_supply_index
+50:                        supply_to_matrix TGFB2_supply_index
+51:                        supply_to_matrix TGFB2_supply_index
+52:                        supply_to_matrix TGFB2_supply_index
+53:                        supply_to_matrix TGFB3_supply_index
+54:                        supply_to_matrix TGFB3_supply_index
+55:                        supply_to_matrix TGFB3_supply_index
+56:                        supply_to_matrix  TGFB_supply_index
+57:                        supply_to_matrix  TGFB_supply_index
+58:                        supply_to_matrix  TGFB_supply_index
+59:                    RAS_to_tgfb_activity   AGT_source_index
+60:                    RAS_to_tgfb_activity   AGT_source_index
+61:                    RAS_to_tgfb_activity   AGT_source_index
+62:                    RAS_to_tgfb_activity         Peri_AGTR1
+63:                    RAS_to_tgfb_activity         Peri_AGTR1
+64:                    RAS_to_tgfb_activity         Peri_AGTR1
+65:                    RAS_to_tgfb_activity   processing_index
+66:                    RAS_to_tgfb_activity   processing_index
+67:                    RAS_to_tgfb_activity   processing_index
+68:         tgfb_activity_to_angII_response       progeny_TGFb
+69:         tgfb_activity_to_angII_response           tf_SMAD2
+70:         tgfb_activity_to_angII_response           tf_SMAD3
+71:                 tgfb_activity_to_matrix       progeny_TGFb
+72:                 tgfb_activity_to_matrix       progeny_TGFb
+73:                 tgfb_activity_to_matrix       progeny_TGFb
+74:                 tgfb_activity_to_matrix           tf_SMAD2
+75:                 tgfb_activity_to_matrix           tf_SMAD2
+76:                 tgfb_activity_to_matrix           tf_SMAD2
+77:                 tgfb_activity_to_matrix           tf_SMAD3
+78:                 tgfb_activity_to_matrix           tf_SMAD3
+79:                 tgfb_activity_to_matrix           tf_SMAD3
+80:               RAS_supply_vs_TGFB_supply   AGT_source_index
+81:               RAS_supply_vs_TGFB_supply   processing_index
+                                     family               from
+                                     <char>             <char>
+                    to                             given    rho        p
+                <char>                            <char>  <num>    <num>
+ 1:       progeny_TGFb                                    0.121 2.59e-01
+ 2:           tf_SMAD2                                    0.062 5.64e-01
+ 3:           tf_SMAD3                                   -0.013 9.00e-01
+ 4:       progeny_TGFb                                    0.080 4.57e-01
+ 5:           tf_SMAD2                                   -0.191 7.31e-02
+ 6:           tf_SMAD3                                   -0.343 9.86e-04
+ 7:       progeny_TGFb                                    0.323 2.03e-03
+ 8:           tf_SMAD2                                    0.129 2.27e-01
+ 9:           tf_SMAD3                                    0.285 6.69e-03
+10:       progeny_TGFb                                    0.129 2.38e-01
+11:           tf_SMAD2                                    0.067 5.38e-01
+12:           tf_SMAD3                                    0.121 2.67e-01
+13:       progeny_TGFb                                    0.234 3.43e-02
+14:           tf_SMAD2                                   -0.063 5.76e-01
+15:           tf_SMAD3                                   -0.118 2.93e-01
+16:       progeny_TGFb                                    0.187 1.03e-01
+17:           tf_SMAD2                                    0.027 8.14e-01
+18:           tf_SMAD3                                    0.263 2.10e-02
+19:       progeny_TGFb                                    0.250 2.13e-02
+20:           tf_SMAD2                                   -0.019 8.62e-01
+21:           tf_SMAD3                                    0.133 2.27e-01
+22: Peri_AT1R_response                                   -0.021 8.42e-01
+23: Peri_AT1R_response                                   -0.347 8.58e-04
+24: Peri_AT1R_response                                    0.383 2.10e-04
+25: Peri_AT1R_response                                    0.239 2.69e-02
+26: Peri_AT1R_response                                   -0.179 1.07e-01
+27: Peri_AT1R_response                                    0.324 4.06e-03
+28: Peri_AT1R_response                                    0.175 1.10e-01
+29: Peri_AT1R_response AGT_source_index+processing_index  0.031 7.89e-01
+30: Peri_AT1R_response AGT_source_index+processing_index -0.418 1.55e-04
+31: Peri_AT1R_response AGT_source_index+processing_index  0.240 3.54e-02
+32: Peri_AT1R_response AGT_source_index+processing_index  0.161 1.63e-01
+33: Peri_AT1R_response AGT_source_index+processing_index -0.248 3.21e-02
+34: Peri_AT1R_response AGT_source_index+processing_index  0.177 1.40e-01
+35: Peri_AT1R_response AGT_source_index+processing_index -0.036 7.58e-01
+36: Peri_AT1R_response                 TGFB_supply_index  0.238 3.38e-02
+37: Peri_AT1R_response                 TGFB_supply_index  0.313 4.22e-03
+38:                 BM                                   -0.077 4.75e-01
+39:       BM_minus_FIB                                   -0.029 7.88e-01
+40:                FIB                                   -0.061 5.68e-01
+41:                 BM                                    0.181 9.02e-02
+42:       BM_minus_FIB                                    0.133 2.15e-01
+43:                FIB                                   -0.102 3.41e-01
+44:                 BM                                    0.018 8.67e-01
+45:       BM_minus_FIB                                   -0.222 3.69e-02
+46:                FIB                                    0.187 7.98e-02
+47:                 BM                                    0.012 9.15e-01
+48:       BM_minus_FIB                                   -0.216 4.53e-02
+49:                FIB                                    0.233 3.08e-02
+50:                 BM                                    0.166 1.36e-01
+51:       BM_minus_FIB                                    0.047 6.78e-01
+52:                FIB                                   -0.004 9.69e-01
+53:                 BM                                   -0.180 1.17e-01
+54:       BM_minus_FIB                                   -0.340 2.45e-03
+55:                FIB                                    0.246 3.13e-02
+56:                 BM                                   -0.025 8.23e-01
+57:       BM_minus_FIB                                   -0.289 7.31e-03
+58:                FIB                                    0.270 1.23e-02
+59:       progeny_TGFb                                    0.088 4.32e-01
+60:           tf_SMAD2                                   -0.062 5.80e-01
+61:           tf_SMAD3                                    0.119 2.87e-01
+62:       progeny_TGFb                                   -0.173 1.06e-01
+63:           tf_SMAD2                                    0.144 1.79e-01
+64:           tf_SMAD3                                    0.016 8.83e-01
+65:       progeny_TGFb                                    0.183 9.37e-02
+66:           tf_SMAD2                                   -0.215 4.81e-02
+67:           tf_SMAD3                                    0.129 2.40e-01
+68: Peri_AT1R_response                                    0.435 2.03e-05
+69: Peri_AT1R_response                                    0.299 4.49e-03
+70: Peri_AT1R_response                                    0.639 1.60e-11
+71:                 BM                                    0.317 2.51e-03
+72:       BM_minus_FIB                                   -0.149 1.62e-01
+73:                FIB                                    0.348 8.28e-04
+74:                 BM                                    0.069 5.20e-01
+75:       BM_minus_FIB                                    0.021 8.44e-01
+76:                FIB                                    0.036 7.37e-01
+77:                 BM                                    0.108 3.12e-01
+78:       BM_minus_FIB                                   -0.394 1.34e-04
+79:                FIB                                    0.471 3.14e-06
+80:  TGFB_supply_index                                    0.177 8.46e-02
+81:  TGFB_supply_index                                    0.265 8.24e-03
+                    to                             given    rho        p
+                <char>                            <char>  <num>    <num>
+          BH n_donors     lo     hi
+       <num>    <int>  <num>  <num>
+ 1: 4.31e-01       89 -0.105  0.333
+ 2: 6.72e-01       89 -0.131  0.271
+ 3: 9.00e-01       89 -0.219  0.185
+ 4: 6.39e-01       89 -0.161  0.322
+ 5: 2.19e-01       89 -0.397  0.036
+ 6: 2.07e-02       89 -0.532 -0.144
+ 7: 2.13e-02       89  0.115  0.520
+ 8: 4.31e-01       89 -0.073  0.339
+ 9: 4.68e-02       89  0.079  0.467
+10: 4.31e-01       86 -0.092  0.321
+11: 6.72e-01       86 -0.128  0.264
+12: 4.31e-01       86 -0.091  0.342
+13: 1.20e-01       82  0.016  0.439
+14: 6.72e-01       82 -0.281  0.159
+15: 4.39e-01       82 -0.340  0.097
+16: 2.70e-01       77 -0.038  0.393
+17: 9.00e-01       77 -0.217  0.257
+18: 8.94e-02       77  0.017  0.485
+19: 8.94e-02       85  0.031  0.448
+20: 9.00e-01       85 -0.235  0.178
+21: 4.31e-01       85 -0.101  0.339
+22: 8.42e-01       89 -0.210  0.181
+23: 3.00e-03       89 -0.530 -0.151
+24: 1.47e-03       89  0.167  0.571
+25: 4.71e-02       86  0.009  0.448
+26: 1.28e-01       82 -0.397  0.062
+27: 9.48e-03       77  0.062  0.509
+28: 1.28e-01       85 -0.062  0.383
+29: 7.89e-01       79 -0.170  0.267
+30: 1.08e-03       79 -0.599 -0.208
+31: 8.27e-02       79 -0.006  0.469
+32: 2.29e-01       78 -0.079  0.387
+33: 8.27e-02       77 -0.463 -0.012
+34: 2.29e-01       73 -0.122  0.407
+35: 7.89e-01       79 -0.280  0.181
+36: 3.38e-02       81  0.008  0.463
+37: 8.44e-03       83  0.072  0.528
+38: 7.13e-01       89 -0.294  0.138
+39: 9.58e-01       89 -0.232  0.181
+40: 7.95e-01       89 -0.253  0.136
+41: 2.10e-01       89 -0.050  0.398
+42: 3.76e-01       89 -0.072  0.321
+43: 5.51e-01       89 -0.309  0.100
+44: 9.58e-01       89 -0.182  0.221
+45: 1.29e-01       89 -0.416 -0.022
+46: 2.09e-01       89 -0.012  0.382
+47: 9.61e-01       86 -0.218  0.220
+48: 1.36e-01       86 -0.397  0.011
+49: 1.29e-01       86  0.013  0.424
+50: 2.59e-01       82 -0.052  0.357
+51: 8.90e-01       82 -0.169  0.282
+52: 9.69e-01       82 -0.220  0.207
+53: 2.45e-01       77 -0.406  0.055
+54: 5.14e-02       77 -0.540 -0.110
+55: 1.29e-01       77 -0.001  0.447
+56: 9.58e-01       85 -0.248  0.200
+57: 7.67e-02       85 -0.481 -0.058
+58: 8.61e-02       85  0.033  0.458
+59: 5.56e-01       82 -0.136  0.287
+60: 6.53e-01       82 -0.287  0.164
+61: 4.30e-01       82 -0.102  0.348
+62: 3.18e-01       89 -0.388  0.062
+63: 4.02e-01       89 -0.049  0.347
+64: 8.83e-01       89 -0.201  0.230
+65: 3.18e-01       85 -0.048  0.382
+66: 3.18e-01       85 -0.423  0.011
+67: 4.30e-01       85 -0.093  0.338
+68: 3.04e-05       89  0.241  0.597
+69: 4.49e-03       89  0.088  0.492
+70: 4.79e-11       89  0.484  0.750
+71: 5.64e-03       89  0.104  0.516
+72: 2.92e-01       89 -0.363  0.053
+73: 2.48e-03       89  0.144  0.522
+74: 6.68e-01       89 -0.143  0.276
+75: 8.44e-01       89 -0.186  0.219
+76: 8.29e-01       89 -0.177  0.248
+77: 4.68e-01       89 -0.107  0.319
+78: 6.01e-04       89 -0.564 -0.221
+79: 2.82e-05       89  0.302  0.629
+80: 8.46e-02       96 -0.032  0.378
+81: 1.65e-02       98  0.060  0.438
+          BH n_donors     lo     hi
+       <num>    <int>  <num>  <num>
+     target_set n_targets n_signature_all n_signature_kept n_signature_scored
+         <char>     <int>           <int>            <int>              <int>
+1: progeny_TGFb       500              12                4                  4
+2:     tf_SMAD2       108               4                1                  1
+3:     tf_SMAD3       189               7                2                  2
+4:    tgfb_smad         7               0                0                  0
+5:     tgfb_ieg         7               1                0                  0
+        scored_genes_shared                              pruned_genes_shared
+                     <char>                                           <char>
+1: CSRP2,IGFBP7,MFAP4,SPARC BGN,COL1A1,COL1A2,COL4A1,COL4A2,COL5A2,ID3,POSTN
+2:                    CSRP2                              ACTA2,COL1A2,COL3A1
+3:             COL6A1,CSRP2                ACTA2,COL1A1,COL1A2,COL3A1,COL5A2
+4:                                                                          
+5:                                                                       ID3
+   n_scored_total score_mode
+            <int>     <char>
+1:             11    up_only
+2:             11    up_only
+3:             11    up_only
+4:             11    up_only
+5:             11    up_only
+   target progeny_TGFb_weight         padj
+   <char>               <num>        <num>
+1:  MFAP4            5.813039 9.458503e-12
+2: IGFBP7            1.962938 9.797677e-05
+3:  SPARC            2.754302 2.275069e-04
+4:  CSRP2            2.941343 5.084567e-04
+signature: 30 derived, 15 kept after pruning, 11 enter the score (up_only)
+
+Reproducibility information:
+R version 4.5.3 (2026-03-11)
+Platform: x86_64-conda-linux-gnu
+Running under: CachyOS
+
+Matrix products: default
+BLAS/LAPACK: /home/kynon/micromamba/envs/fig5_r/lib/libopenblasp-r0.3.34.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: America/Chicago
+tzcode source: system (glibc)
+
+attached base packages:
+[1] parallel  stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] lmerTest_3.2-1      lme4_2.0-6          Matrix_1.7-5       
+[4] data.table_1.18.6.1 optparse_1.8.2     
+
+loaded via a namespace (and not attached):
+ [1] gtable_0.3.6        dplyr_1.2.1         compiler_4.5.3     
+ [4] tidyselect_1.2.1    Rcpp_1.1.2          splines_4.5.3      
+ [7] scales_1.4.0        boot_1.3-32         lattice_0.23-1     
+[10] ggplot2_4.0.3       R6_2.6.1            generics_0.1.4     
+[13] rbibutils_2.4.1     MASS_7.3-66         tibble_3.3.1       
+[16] nloptr_2.2.1        minqa_1.2.8         pillar_1.11.1      
+[19] RColorBrewer_1.1-3  R.utils_2.13.0      rlang_1.3.0        
+[22] S7_0.2.2            cli_3.6.6           magrittr_2.0.5     
+[25] Rdpack_2.6.6        grid_4.5.3          lifecycle_1.0.5    
+[28] nlme_3.1-170        R.oo_1.27.1         R.methodsS3_1.8.2  
+[31] reformulas_0.4.4    vctrs_0.7.3         glue_1.8.1         
+[34] farver_2.1.2        numDeriv_2016.8-1.1 tools_4.5.3        
+[37] pkgconfig_2.0.3    

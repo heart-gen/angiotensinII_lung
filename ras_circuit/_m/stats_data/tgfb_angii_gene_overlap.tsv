@@ -1,0 +1,6 @@
+target_set	n_targets	n_signature_all	n_signature_kept	n_signature_scored	scored_genes_shared	pruned_genes_shared	n_scored_total	score_mode
+progeny_TGFb	500	12	4	4	CSRP2,IGFBP7,MFAP4,SPARC	BGN,COL1A1,COL1A2,COL4A1,COL4A2,COL5A2,ID3,POSTN	11	up_only
+tf_SMAD2	108	4	1	1	CSRP2	ACTA2,COL1A2,COL3A1	11	up_only
+tf_SMAD3	189	7	2	2	COL6A1,CSRP2	ACTA2,COL1A1,COL1A2,COL3A1,COL5A2	11	up_only
+tgfb_smad	7	0	0	0			11	up_only
+tgfb_ieg	7	1	0	0		ID3	11	up_only

@@ -4,3 +4,4 @@ omnipath	1.0.12
 progeny_human_top500.tsv	md5=2da40521c61d990b064721d3918075e0
 collectri_human.tsv	route=decoupler.op
 collectri_human.tsv	md5=e0ad0ea0012e3e14a12d17a553b12086
+hallmark_tgf_beta_signaling.tsv	source=msigdbr 26.1.1 (offline cache); MSigDB 2026.1.Hs; set HALLMARK_TGF_BETA_SIGNALING; n=54; md5=505665f04724c10bafce9e27a84cf849; exported 2026-11-21T14:10:01-0600
