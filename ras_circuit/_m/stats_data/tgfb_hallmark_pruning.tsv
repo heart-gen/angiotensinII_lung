@@ -1,0 +1,55 @@
+gene	pericyte_detect	pruned_relaxed	pruned_indep	in_hallmark_relaxed	in_hallmark_indep
+ACVR1	0.0761986301369863			True	True
+APC	0.1404109589041096			True	True
+ARID4B	0.3411815068493151			True	True
+BCAR3	0.031592465753424656			True	True
+BMP2	0.05976027397260274			True	True
+BMPR1A	0.14820205479452056			True	True
+BMPR2	0.2731164383561644		progeny_TGFb	True	False
+CDH1	0.004366438356164384		collectri_SMAD2_SMAD3	True	False
+CDK9	0.11207191780821918			True	True
+CDKN1C	0.08313356164383562			True	True
+CTNNB1	0.23895547945205478		collectri_SMAD2_SMAD3	True	False
+ENG	0.26943493150684933			True	True
+FKBP1A	0.29726027397260274			True	True
+FNTA	0.13107876712328767			True	True
+FURIN	0.04511986301369863		collectri_SMAD2_SMAD3	True	False
+HDAC1	0.1404109589041096			True	True
+HIPK2	0.28022260273972605			True	True
+ID1	0.26386986301369864	bm_panels.tgfb_response	bm_panels.tgfb_response;progeny_TGFb;collectri_SMAD2_SMAD3	False	False
+ID2	0.06181506849315069	bm_panels.tgfb_response	bm_panels.tgfb_response;progeny_TGFb	False	False
+ID3	0.5125856164383562	bm_panels.tgfb_response;angII_signature	bm_panels.tgfb_response;angII_signature;progeny_TGFb	False	False
+IFNGR2		absent	absent	False	False
+JUNB	0.5645547945205479	bm_panels.tgfb_response	bm_panels.tgfb_response;progeny_TGFb	False	False
+KLF10	0.12063356164383561	bm_panels.tgfb_response	bm_panels.tgfb_response	False	False
+LEFTY2	0.00034246575342465754			True	True
+LTBP2	0.10402397260273973		progeny_TGFb	True	False
+MAP3K7	0.0913527397260274			True	True
+NCOR2	0.1723458904109589			True	True
+NOG	0.0004280821917808219			True	True
+PMEPA1	0.12071917808219178	bm_panels.tgfb_response	bm_panels.tgfb_response;progeny_TGFb	False	False
+PPM1A	0.10590753424657534			True	True
+PPP1CA	0.1389554794520548			True	True
+PPP1R15A	0.36455479452054795			True	True
+RAB31	0.13501712328767124			True	True
+RHOA	0.4580479452054795		collectri_SMAD2_SMAD3	True	False
+SERPINE1	0.10513698630136986	pericyte_states.activated_migratory;legacy_AT1R_PROGRAM	pericyte_states.activated_migratory;legacy_AT1R_PROGRAM;progeny_TGFb;collectri_SMAD2_SMAD3	False	False
+SKI	0.0961472602739726	bm_panels.tgfb_response	bm_panels.tgfb_response;progeny_TGFb	False	False
+SKIL	0.16977739726027397	bm_panels.tgfb_response	bm_panels.tgfb_response;progeny_TGFb	False	False
+SLC20A1	0.03767123287671233			True	True
+SMAD1	0.026797945205479453			True	True
+SMAD3	0.06772260273972602	bm_panels.tgfb_receptor	bm_panels.tgfb_receptor;progeny_TGFb	False	False
+SMAD6	0.015839041095890412		progeny_TGFb	True	False
+SMAD7	0.0351027397260274	bm_panels.tgfb_response	bm_panels.tgfb_response;progeny_TGFb;collectri_SMAD2_SMAD3	False	False
+SMURF1		absent	absent	False	False
+SMURF2	0.1086472602739726			True	True
+SPTBN1	0.3994006849315068			True	True
+TGFB1	0.10162671232876712	legacy_AT1R_PROGRAM	legacy_AT1R_PROGRAM;progeny_TGFb;collectri_SMAD2_SMAD3	False	False
+TGFBR1	0.0675513698630137	bm_panels.tgfb_receptor	bm_panels.tgfb_receptor;progeny_TGFb;collectri_SMAD2_SMAD3	False	False
+TGIF1	0.06660958904109589	bm_panels.tgfb_response	bm_panels.tgfb_response	False	False
+THBS1	0.35368150684931504	pericyte_states.activated_migratory	pericyte_states.activated_migratory;collectri_SMAD2_SMAD3	False	False
+TJP1	0.5083904109589041			True	True
+TRIM33	0.14657534246575343			True	True
+UBE2D3	0.405736301369863			True	True
+WWTR1	0.12448630136986301			True	True
+XIAP	0.13809931506849316		collectri_SMAD2_SMAD3	True	False

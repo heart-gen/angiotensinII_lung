@@ -13,6 +13,7 @@ readouts of equal sparsity. This script builds those controls from the pericyte 
     expression and the regulator's target weights (0 for non-targets). It is re-implemented
     here in closed form (decoupler is not installed on the workstation) and CHECKED against
     the values 03 stored in at1r_response_metadata.tsv.gz before anything else is used.
+    Like decoupler, it fits over the genes detected in at least one cell (see main()).
     Null regulator k keeps every weight and swaps each target for a random gene drawn from
     the 40 pool genes nearest to it in pericyte detection (no gene twice in one regulator).
     This differs from 11's matcher, which takes the single nearest gene: with ~500 targets
@@ -135,6 +136,17 @@ def main():
     gix = pd.Series(np.arange(genes.size), index=genes)
     X = sp.csr_matrix(adata.X).astype(np.float64)
     logging.info(f"pericytes: {adata.n_obs} x {adata.n_vars}")
+    # decoupler (dc.mt.ulm, empty=True by default) drops features that are zero in every
+    # cell before fitting, so 03's activities are correlations over the NON-EMPTY genes
+    # only. Fitting over all 55,329 genes gives r ~0.993-0.998 against the stored values;
+    # over the non-empty genes it reproduces them to ~1e-12. The ULM block below therefore
+    # works in that universe; the Hallmark block (score_genes, as 03) keeps every gene.
+    nonempty = np.asarray((X != 0).sum(axis=0)).ravel() > 0
+    ugenes = genes[nonempty]
+    ugix = pd.Series(np.arange(ugenes.size), index=ugenes)
+    Xu = X[:, nonempty]
+    det_u = det[ugenes].to_numpy()
+    logging.info(f"ULM universe: {ugenes.size} non-empty of {genes.size} genes")
 
     aud = pd.read_csv(a.audit, sep="\t")
     ex03 = sc3.excluded()
@@ -156,10 +168,11 @@ def main():
 
     # ---- (1) ULM readouts: reproduce, then null -------------------------------------
     for col, net in nets.items():
-        tix = gix[net["target"]].to_numpy()
+        net = net[net["target"].isin(ugenes)]       # decoupler drops all-zero targets too
+        tix = ugix[net["target"]].to_numpy()
         w = net["weight"].to_numpy(dtype=np.float64)
-        W = sp.csc_matrix((w, (tix, np.zeros(tix.size, dtype=int))), shape=(genes.size, 1))
-        obs = ulm(X, W)[:, 0]
+        W = sp.csc_matrix((w, (tix, np.zeros(tix.size, dtype=int))), shape=(ugenes.size, 1))
+        obs = ulm(Xu, W)[:, 0]
         ref = meta[col].to_numpy()
         rr = float(np.corrcoef(obs, ref)[0, 1])
         mad = float(np.max(np.abs(obs - ref)))
@@ -174,16 +187,17 @@ def main():
                          and det[g] > 0])
         pdet = det[pool].to_numpy()
         o = np.argsort(pdet, kind="stable")
-        picks = window_match(det[net["target"]].to_numpy(), pdet[o], gix[pool].to_numpy()[o],
+        # pool genes all have det > 0, so all are in the non-empty universe
+        picks = window_match(det[net["target"]].to_numpy(), pdet[o], ugix[pool].to_numpy()[o],
                              a.n_null, rng)
         rows = picks.ravel()
         cols_ = np.repeat(np.arange(a.n_null), tix.size)
         Wn = sp.csc_matrix((np.tile(w, a.n_null), (rows, cols_)),
-                           shape=(genes.size, a.n_null))
-        T = ulm(X, Wn)
+                           shape=(ugenes.size, a.n_null))
+        T = ulm(Xu, Wn)
         for k in range(a.n_null):
             null_store[f"null_{col}_{k + 1:04d}"] = T[:, k].astype(np.float32)
-        achieved = det.to_numpy()[picks].mean(axis=1)
+        achieved = det_u[picks].mean(axis=1)
         audit.append({"readout": col, "kind": "ULM (weights kept, targets swapped)",
                       "n_genes": tix.size, "pool_size": pool.size,
                       "reproduction_r_vs_03": rr, "reproduction_max_abs_diff": mad,

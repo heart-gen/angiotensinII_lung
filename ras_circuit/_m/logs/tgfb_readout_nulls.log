@@ -1,0 +1,26 @@
+2026-11-29 08:17:32,669 [INFO] pericytes: 11680 x 55329
+2026-11-29 08:17:32,800 [INFO] ULM universe: 29042 non-empty of 55329 genes
+2026-11-29 08:17:33,093 [INFO] [progeny_TGFb] 484 targets; reproduction of 03: r = 1.000000, max |diff| = 1.41e-12
+2026-11-29 08:17:36,455 [INFO] [progeny_TGFb] null: target detection 0.0965, achieved 0.0954
+2026-11-29 08:17:36,529 [INFO] [tf_SMAD2] 96 targets; reproduction of 03: r = 1.000000, max |diff| = 1.41e-12
+2026-11-29 08:17:37,737 [INFO] [tf_SMAD2] null: target detection 0.1237, achieved 0.1237
+2026-11-29 08:17:37,814 [INFO] [tf_SMAD3] 170 targets; reproduction of 03: r = 1.000000, max |diff| = 2.139e-12
+2026-11-29 08:17:39,482 [INFO] [tf_SMAD3] null: target detection 0.1182, achieved 0.1181
+2026-11-29 08:17:39,487 [INFO] Hallmark TGF-beta: 54 genes -> indep 29, relaxed 37
+2026-11-29 08:18:39,709 [INFO] [hallmark_indep] scored 100/1000
+2026-11-29 08:18:54,025 [INFO] [hallmark_indep] scored 200/1000
+2026-11-29 08:19:08,177 [INFO] [hallmark_indep] scored 300/1000
+2026-11-29 08:19:22,558 [INFO] [hallmark_indep] scored 400/1000
+2026-11-29 08:19:36,823 [INFO] [hallmark_indep] scored 500/1000
+2026-11-29 08:19:50,988 [INFO] [hallmark_indep] scored 600/1000
+2026-11-29 08:20:05,161 [INFO] [hallmark_indep] scored 700/1000
+2026-11-29 08:20:19,365 [INFO] [hallmark_indep] scored 800/1000
+2026-11-29 08:20:33,515 [INFO] [hallmark_indep] scored 900/1000
+2026-11-29 08:20:47,666 [INFO] [hallmark_indep] scored 1000/1000
+2026-11-29 08:20:52,010 [INFO] units: 543; null readouts: 4000
+         readout                                    kind  n_genes  pool_size  reproduction_r_vs_03  reproduction_max_abs_diff  target_mean_detect  null_mean_detect  null_mean_detect_sd  n_null
+    progeny_TGFb     ULM (weights kept, targets swapped)      484    28317.0                   1.0               1.410427e-12            0.096502          0.095367             0.000274    1000
+        tf_SMAD2     ULM (weights kept, targets swapped)       96    28317.0                   1.0               1.410427e-12            0.123739          0.123658             0.000474    1000
+        tf_SMAD3     ULM (weights kept, targets swapped)      170    28317.0                   1.0               2.138734e-12            0.118227          0.118146             0.000375    1000
+  hallmark_indep score_genes (11's nearest-gene matcher)       29    28288.0                   NaN                        NaN            0.168192          0.168169             0.000003    1000
+hallmark_relaxed score_genes (no null; overlaps PROGENy)       37        NaN                   NaN                        NaN            0.166355               NaN                  NaN       0
