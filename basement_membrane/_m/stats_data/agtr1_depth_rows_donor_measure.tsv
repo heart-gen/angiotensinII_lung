@@ -1,0 +1,10 @@
+quantity	value
+n_donors	89
+n_studies	18
+min_pericytes_per_donor	10
+spearman_adj_rate_vs_NB_donor_BLUP	0.950
+n_donors_with_BLUP	89
+NB_fit_warnings	iteration limit reached | Model failed to converge with max|grad| = 0.0199528 (tol = 0.002, component 1) See ?lme4::convergence and ?lme4::troubleshooting.
+spearman_adj_rate_vs_depth	-0.028
+spearman_detected_fraction_vs_depth	0.535
+p_detected_fraction_vs_depth	6.47e-08

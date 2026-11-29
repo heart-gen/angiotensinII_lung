@@ -1,0 +1,166 @@
+row	gene	block	n_donors	n_pericytes	expr	expr_z	detect	row_set
+low	COL4A1	basement_membrane	30	3033	2.16596088397883	0.00492372258891954	0.803661414701504	donor AGTR1, depth-adjusted tertile
+high	COL4A1	basement_membrane	30	4373	2.17309692301182	0.059751793045683	0.843338419698145	donor AGTR1, depth-adjusted tertile
+mid	COL4A1	basement_membrane	29	3993	2.04485300485433	-0.0669057058288993	0.791837388306671	donor AGTR1, depth-adjusted tertile
+low	COL4A2	basement_membrane	30	3033	2.07909647063199	0.106376665529381	0.793337065539763	donor AGTR1, depth-adjusted tertile
+high	COL4A2	basement_membrane	30	4373	2.1055213521826	0.0906700976699706	0.824331907164972	donor AGTR1, depth-adjusted tertile
+mid	COL4A2	basement_membrane	29	3993	2.0553285397072	-0.203841479171743	0.796885088159138	donor AGTR1, depth-adjusted tertile
+low	COL15A1	basement_membrane	30	3033	0.0649913585657257	0.0523640887193799	0.0348380292933287	donor AGTR1, depth-adjusted tertile
+high	COL15A1	basement_membrane	30	4373	0.044868625983464	-0.163566219013772	0.0291619206674752	donor AGTR1, depth-adjusted tertile
+mid	COL15A1	basement_membrane	29	3993	0.0800960753200896	0.11503668651144	0.0454022379728991	donor AGTR1, depth-adjusted tertile
+low	COL18A1	basement_membrane	30	3033	1.30392199334013	0.163641266760273	0.557874400712001	donor AGTR1, depth-adjusted tertile
+high	COL18A1	basement_membrane	30	4373	1.14863693510909	-0.0595084369951153	0.509879608141779	donor AGTR1, depth-adjusted tertile
+mid	COL18A1	basement_membrane	29	3993	1.29572476546841	-0.10772361699844	0.573809412270333	donor AGTR1, depth-adjusted tertile
+low	LAMA1	basement_membrane	30	3033	0.00882578093004848	-0.0462458454613446	0.00436645387023952	donor AGTR1, depth-adjusted tertile
+high	LAMA1	basement_membrane	30	4373	0.0172393475023149	-0.0144987205818586	0.00934910836721289	donor AGTR1, depth-adjusted tertile
+mid	LAMA1	basement_membrane	29	3993	0.0223979279486737	0.0628392062515895	0.0113235522241347	donor AGTR1, depth-adjusted tertile
+low	LAMA2	basement_membrane	30	3033	0.856090521528057	0.0739502316096756	0.376977174453383	donor AGTR1, depth-adjusted tertile
+high	LAMA2	basement_membrane	30	4373	0.78594464720382	0.076351346882631	0.35500613859291	donor AGTR1, depth-adjusted tertile
+mid	LAMA2	basement_membrane	29	3993	0.715696218292873	-0.155484391543765	0.338277224592316	donor AGTR1, depth-adjusted tertile
+low	LAMA3	basement_membrane	30	3033	0.0332422828280827	-0.085159035577046	0.0185910230369324	donor AGTR1, depth-adjusted tertile
+high	LAMA3	basement_membrane	30	4373	0.0665290485687829	0.167856528014828	0.0327090098696311	donor AGTR1, depth-adjusted tertile
+mid	LAMA3	basement_membrane	29	3993	0.0508259797719843	-0.0855491301080504	0.0261686934478617	donor AGTR1, depth-adjusted tertile
+low	LAMA4	basement_membrane	30	3033	0.869134958057217	0.240877973990544	0.397363991209882	donor AGTR1, depth-adjusted tertile
+high	LAMA4	basement_membrane	30	4373	0.650935969175289	-0.157844165433916	0.309421568748687	donor AGTR1, depth-adjusted tertile
+mid	LAMA4	basement_membrane	29	3993	0.758175282052919	-0.0858970433344416	0.368655397161923	donor AGTR1, depth-adjusted tertile
+low	LAMA5	basement_membrane	30	3033	0.141674755146613	0.159809356411662	0.0701890834805248	donor AGTR1, depth-adjusted tertile
+high	LAMA5	basement_membrane	30	4373	0.133119326391033	-0.138718558282897	0.0690268954493763	donor AGTR1, depth-adjusted tertile
+mid	LAMA5	basement_membrane	29	3993	0.130683382774454	-0.0218180670297567	0.0725791308162369	donor AGTR1, depth-adjusted tertile
+low	LAMB1	basement_membrane	30	3033	1.50177580296134	-0.277947244943044	0.615299618651696	donor AGTR1, depth-adjusted tertile
+high	LAMB1	basement_membrane	30	4373	1.57144999579642	0.294203691339163	0.652789947162248	donor AGTR1, depth-adjusted tertile
+mid	LAMB1	basement_membrane	29	3993	1.4435992920389	-0.016817013513227	0.625534734819386	donor AGTR1, depth-adjusted tertile
+low	LAMB2	basement_membrane	30	3033	0.310350941106338	0.0602462935705519	0.154296036973767	donor AGTR1, depth-adjusted tertile
+high	LAMB2	basement_membrane	30	4373	0.326551661480664	0.167459066603569	0.165552316083023	donor AGTR1, depth-adjusted tertile
+mid	LAMB2	basement_membrane	29	3993	0.291429160883945	-0.235557269145643	0.153805706990327	donor AGTR1, depth-adjusted tertile
+low	LAMB3	basement_membrane	30	3033	0.0224292103575793	0.229548497626152	0.0115754628093693	donor AGTR1, depth-adjusted tertile
+high	LAMB3	basement_membrane	30	4373	0.0132024808559965	-0.207915857983646	0.00693310508717662	donor AGTR1, depth-adjusted tertile
+mid	LAMB3	basement_membrane	29	3993	0.0176324936517807	-0.0223785927336262	0.00988549741097233	donor AGTR1, depth-adjusted tertile
+low	LAMB4	basement_membrane	30	3033	0.00503051740323948	-0.0522559826455439	0.00255419597139187	donor AGTR1, depth-adjusted tertile
+high	LAMB4	basement_membrane	30	4373	0.0136232296695313	0.0979943342409072	0.00661810833901735	donor AGTR1, depth-adjusted tertile
+mid	LAMB4	basement_membrane	29	3993	0.00732130407990286	-0.0473155361331344	0.00400242791617457	donor AGTR1, depth-adjusted tertile
+low	LAMC1	basement_membrane	30	3033	0.555419039889945	0.144513625453905	0.262373073038734	donor AGTR1, depth-adjusted tertile
+high	LAMC1	basement_membrane	30	4373	0.451687427604249	-0.0113180397540656	0.228170904659539	donor AGTR1, depth-adjusted tertile
+mid	LAMC1	basement_membrane	29	3993	0.493001758067333	-0.137788536930868	0.257547983254814	donor AGTR1, depth-adjusted tertile
+low	LAMC2	basement_membrane	30	3033	0.00631907126677988	-0.0138421871539443	0.00319745368397365	donor AGTR1, depth-adjusted tertile
+high	LAMC2	basement_membrane	30	4373	0.00612408850403041	-0.125843536599716	0.00290191043183657	donor AGTR1, depth-adjusted tertile
+mid	LAMC2	basement_membrane	29	3993	0.0178405338992833	0.144502472848614	0.00983159073333886	donor AGTR1, depth-adjusted tertile
+low	LAMC3	basement_membrane	30	3033	1.05275380133601	-0.220284748658005	0.466212382487861	donor AGTR1, depth-adjusted tertile
+high	LAMC3	basement_membrane	30	4373	1.48706767170927	0.235118623173409	0.628940136756398	donor AGTR1, depth-adjusted tertile
+mid	LAMC3	basement_membrane	29	3993	1.34262912109678	-0.0153453874297272	0.58855521339434	donor AGTR1, depth-adjusted tertile
+low	NID1	basement_membrane	30	3033	1.34489569129789	-0.152840874886191	0.574901490181709	donor AGTR1, depth-adjusted tertile
+high	NID1	basement_membrane	30	4373	1.47350860262431	0.127316049205687	0.630847743184926	donor AGTR1, depth-adjusted tertile
+mid	NID1	basement_membrane	29	3993	1.42385978875999	0.0264049920832799	0.62541861369797	donor AGTR1, depth-adjusted tertile
+low	NID2	basement_membrane	30	3033	0.297608800219147	0.156099328298	0.144564941611415	donor AGTR1, depth-adjusted tertile
+high	NID2	basement_membrane	30	4373	0.163167087173247	-0.0681051445552787	0.0836937551983825	donor AGTR1, depth-adjusted tertile
+mid	NID2	basement_membrane	29	3993	0.256790667656031	-0.0910284659407461	0.136942234501488	donor AGTR1, depth-adjusted tertile
+low	HSPG2	basement_membrane	30	3033	0.251714133476335	-0.0157560913583396	0.127885027711092	donor AGTR1, depth-adjusted tertile
+high	HSPG2	basement_membrane	30	4373	0.366687021270038	0.103890512416217	0.174574352807096	donor AGTR1, depth-adjusted tertile
+mid	HSPG2	basement_membrane	29	3993	0.305478984892348	-0.0911735390253899	0.159420144209881	donor AGTR1, depth-adjusted tertile
+low	AGRN	basement_membrane	30	3033	0.131934190966653	0.135739368371926	0.0713163848948445	donor AGTR1, depth-adjusted tertile
+high	AGRN	basement_membrane	30	4373	0.128166487200471	-0.0482224258473364	0.0674702862743625	donor AGTR1, depth-adjusted tertile
+mid	AGRN	basement_membrane	29	3993	0.138934293728074	-0.0905347681288859	0.077013744345824	donor AGTR1, depth-adjusted tertile
+low	COL1A1	fibrillar_core	30	3033	0.409075724806008	0.0978075384468594	0.189195413463751	donor AGTR1, depth-adjusted tertile
+high	COL1A1	fibrillar_core	30	4373	0.228945458860631	-0.133144304929577	0.114078599306773	donor AGTR1, depth-adjusted tertile
+mid	COL1A1	fibrillar_core	29	3993	0.284621767370029	0.0365552756717773	0.142284551831992	donor AGTR1, depth-adjusted tertile
+low	COL1A2	fibrillar_core	30	3033	1.56607224487493	0.0289199185926522	0.623191657418914	donor AGTR1, depth-adjusted tertile
+high	COL1A2	fibrillar_core	30	4373	1.40931184426811	0.0012883891128286	0.57983841047965	donor AGTR1, depth-adjusted tertile
+mid	COL1A2	fibrillar_core	29	3993	1.5542645584893	-0.0312499734884282	0.641411688312543	donor AGTR1, depth-adjusted tertile
+low	COL3A1	fibrillar_core	30	3033	0.768953318786434	-0.0302087779052072	0.331830317859751	donor AGTR1, depth-adjusted tertile
+high	COL3A1	fibrillar_core	30	4373	0.570595537074912	-0.0202595059145155	0.252598982058377	donor AGTR1, depth-adjusted tertile
+mid	COL3A1	fibrillar_core	29	3993	0.65441373775756	0.0522085694686788	0.300076810330299	donor AGTR1, depth-adjusted tertile
+low	COL5A1	fibrillar_minor	30	3033	0.426007522159311	0.158125719660062	0.214204278584878	donor AGTR1, depth-adjusted tertile
+high	COL5A1	fibrillar_minor	30	4373	0.24083140313082	-0.0966994115091039	0.128652198087223	donor AGTR1, depth-adjusted tertile
+mid	COL5A1	fibrillar_minor	29	3993	0.316162090332719	-0.0635444567078875	0.164995890107065	donor AGTR1, depth-adjusted tertile
+low	COL5A2	fibrillar_minor	30	3033	1.06198857768787	0.157824224866621	0.471707523066055	donor AGTR1, depth-adjusted tertile
+high	COL5A2	fibrillar_minor	30	4373	0.760762148556207	-0.157578636825897	0.355832099631678	donor AGTR1, depth-adjusted tertile
+mid	COL5A2	fibrillar_minor	29	3993	0.901502815970086	-0.000254056593853074	0.422511351618288	donor AGTR1, depth-adjusted tertile
+low	COL5A3	fibrillar_minor	30	3033	0.559893385967983	-0.144604124099975	0.262298953477002	donor AGTR1, depth-adjusted tertile
+high	COL5A3	fibrillar_minor	30	4373	0.691799805487945	0.297907544245129	0.319518959878636	donor AGTR1, depth-adjusted tertile
+mid	COL5A3	fibrillar_minor	29	3993	0.671836356468399	-0.158589744977746	0.32597630183389	donor AGTR1, depth-adjusted tertile
+low	COL11A1	fibrillar_minor	30	3033	0.00243578909165368	-0.10207971145795	0.00150462155225223	donor AGTR1, depth-adjusted tertile
+high	COL11A1	fibrillar_minor	30	4373	0.00215626532129817	-0.00733506481487355	0.00103853955375254	donor AGTR1, depth-adjusted tertile
+mid	COL11A1	fibrillar_minor	29	3993	0.00706802437865039	0.113187699592576	0.00375598086124402	donor AGTR1, depth-adjusted tertile
+low	COL11A2	fibrillar_minor	30	3033	0.00758546548536545	0.135178387305903	0.00373417433592306	donor AGTR1, depth-adjusted tertile
+high	COL11A2	fibrillar_minor	30	4373	0.00966839486272232	-0.0157210754625357	0.00577731237729334	donor AGTR1, depth-adjusted tertile
+mid	COL11A2	fibrillar_minor	29	3993	0.000251316451788719	-0.123576529493138	0.000123328735749797	donor AGTR1, depth-adjusted tertile
+low	SFTPC	ambient_tracer	30	3033	0.450151988155164	-0.223443211590255	0.181470469714155	donor AGTR1, depth-adjusted tertile
+high	SFTPC	ambient_tracer	30	4373	0.732488915607339	0.216906955754174	0.309735239341634	donor AGTR1, depth-adjusted tertile
+mid	SFTPC	ambient_tracer	29	3993	0.634678870917595	0.00676164396835965	0.259035032879737	donor AGTR1, depth-adjusted tertile
+low	SFTPB	ambient_tracer	30	3033	0.293666663472906	-0.0362592138410326	0.135595196537313	donor AGTR1, depth-adjusted tertile
+high	SFTPB	ambient_tracer	30	4373	0.45587273455362	0.120753503029986	0.189797458949776	donor AGTR1, depth-adjusted tertile
+mid	SFTPB	ambient_tracer	29	3993	0.320839491465769	-0.087407885367883	0.140353447737797	donor AGTR1, depth-adjusted tertile
+low	SCGB1A1	ambient_tracer	30	3033	0.268365360750412	-0.0504946712748931	0.124758416456529	donor AGTR1, depth-adjusted tertile
+high	SCGB1A1	ambient_tracer	30	4373	0.402744707681125	0.152875243164993	0.197556328759644	donor AGTR1, depth-adjusted tertile
+mid	SCGB1A1	ambient_tracer	29	3993	0.328325836060372	-0.105910936438035	0.146232560806308	donor AGTR1, depth-adjusted tertile
+low	SCGB3A2	ambient_tracer	30	3033	0.153135703879404	0.138148275941442	0.0771358754306281	donor AGTR1, depth-adjusted tertile
+high	SCGB3A2	ambient_tracer	30	4373	0.145667702270214	-0.137101079997779	0.0724377528592818	donor AGTR1, depth-adjusted tertile
+mid	SCGB3A2	ambient_tracer	29	3993	0.152785089373938	-0.00108330614861746	0.0677109203947381	donor AGTR1, depth-adjusted tertile
+low	PTPRC	ambient_tracer	30	3033	0.0799494976864365	-0.0369160381880057	0.0361056960629496	donor AGTR1, depth-adjusted tertile
+high	PTPRC	ambient_tracer	30	4373	0.0929800351469648	0.15142062110243	0.0432279785388525	donor AGTR1, depth-adjusted tertile
+mid	PTPRC	ambient_tracer	29	3993	0.0323079543019604	-0.118453016808025	0.0173474743982271	donor AGTR1, depth-adjusted tertile
+AGTR1 undetected	COL4A1	basement_membrane	71	6779	2.14093982406438	-0.0024422241349721	0.813694767717387	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	COL4A1	basement_membrane	71	4218	2.16320080585194	0.00244222413497176	0.858361170843482	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	COL4A2	basement_membrane	71	6779	2.15624806197429	-0.0858139700586355	0.82371678203849	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	COL4A2	basement_membrane	71	4218	2.20061952075922	0.0858139700586356	0.878004463627759	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	COL15A1	basement_membrane	71	6779	0.080363633424809	0.0511217762861998	0.0432977232726975	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	COL15A1	basement_membrane	71	4218	0.0666828484985664	-0.0511217762861998	0.0414429870396134	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	COL18A1	basement_membrane	71	6779	1.23402867816188	-0.163896978586033	0.530237717318433	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	COL18A1	basement_membrane	71	4218	1.33603289015042	0.163896978586033	0.623084250427839	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	LAMA1	basement_membrane	71	6779	0.00950307226754004	-0.0330631673121992	0.00427144418247646	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	LAMA1	basement_membrane	71	4218	0.0239612537603429	0.0330631673121992	0.0150452432497314	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	LAMA2	basement_membrane	71	6779	0.742392849415911	-0.341633480395352	0.329539098147374	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	LAMA2	basement_membrane	71	4218	0.936539776239148	0.341633480395352	0.452587516439429	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	LAMA3	basement_membrane	71	6779	0.0616845332000845	0.0191382718663077	0.031231631533641	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	LAMA3	basement_membrane	71	4218	0.0433159593540352	-0.0191382718663077	0.0226867846967318	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	LAMA4	basement_membrane	71	6779	0.765622850003592	-0.0811743581605694	0.354779102819985	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	LAMA4	basement_membrane	71	4218	0.808792423353899	0.0811743581605695	0.407174575358968	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	LAMA5	basement_membrane	71	6779	0.131620913565495	0.0184535717059891	0.0684020058112548	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	LAMA5	basement_membrane	71	4218	0.130448311610198	-0.0184535717059892	0.073641914461729	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	LAMB1	basement_membrane	71	6779	1.43802839894824	-0.210892192142719	0.606037103812302	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	LAMB1	basement_membrane	71	4218	1.58699461374238	0.210892192142718	0.699897187929812	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	LAMB2	basement_membrane	71	6779	0.300615791841487	-0.0445508299121143	0.146004271217232	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	LAMB2	basement_membrane	71	4218	0.305875333328283	0.0445508299121143	0.169925038997485	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	LAMB3	basement_membrane	71	6779	0.0223525024459331	0.0633948081804021	0.0116447615876417	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	LAMB3	basement_membrane	71	4218	0.0176439130843778	-0.0633948081804021	0.0108647314981699	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	LAMB4	basement_membrane	71	6779	0.0102509773235474	-0.00774860462660122	0.00490693633315499	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	LAMB4	basement_membrane	71	4218	0.0126267154504986	0.00774860462660125	0.00694437953521616	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	LAMC1	basement_membrane	71	6779	0.524384696961935	-0.0587737110181538	0.25657295272672	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	LAMC1	basement_membrane	71	4218	0.545882273717752	0.0587737110181539	0.289141904954578	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	LAMC2	basement_membrane	71	6779	0.00718039902422636	-0.0316410333557354	0.00322563042968253	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	LAMC2	basement_membrane	71	4218	0.0161598980163611	0.0316410333557354	0.00943587587991957	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	LAMC3	basement_membrane	71	6779	1.24935659339449	-0.28489493095965	0.528887300193849	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	LAMC3	basement_membrane	71	4218	1.45712294471905	0.28489493095965	0.66519911268477	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	NID1	basement_membrane	71	6779	1.44050710114008	-0.0522078485818283	0.610771740368827	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	NID1	basement_membrane	71	4218	1.45016390585728	0.0522078485818284	0.659403655061894	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	NID2	basement_membrane	71	6779	0.225361051154249	-0.200569853214783	0.113605750734046	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	NID2	basement_membrane	71	4218	0.280607724236548	0.200569853214782	0.154473228077421	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	HSPG2	basement_membrane	71	6779	0.303645484774304	-0.146803623433132	0.144018946744	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	HSPG2	basement_membrane	71	4218	0.377275250573778	0.146803623433132	0.200498676229407	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	AGRN	basement_membrane	71	6779	0.137670038675429	-0.0285028052535485	0.0686614999682435	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	AGRN	basement_membrane	71	4218	0.136320684734836	0.0285028052535485	0.0829125278945782	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	COL1A1	fibrillar_core	71	6779	0.374731194638452	0.0964684078992984	0.178070452771645	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	COL1A1	fibrillar_core	71	4218	0.308462228118747	-0.0964684078992984	0.163197139438089	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	COL1A2	fibrillar_core	71	6779	1.45625903137421	-0.13367349076169	0.594836055652531	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	COL1A2	fibrillar_core	71	4218	1.57585231362216	0.133673490761695	0.672113631330077	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	COL3A1	fibrillar_core	71	6779	0.718186788710361	0.0606295733853255	0.3145623196893	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	COL3A1	fibrillar_core	71	4218	0.667125841520419	-0.0606295733853255	0.318698925856245	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	COL5A1	fibrillar_minor	71	6779	0.343898379026451	-0.022689778754556	0.171420868624851	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	COL5A1	fibrillar_minor	71	4218	0.360636808022081	0.0226897787545558	0.20369216630751	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	COL5A2	fibrillar_minor	71	6779	0.898897550703771	-0.262580853374494	0.401632024298921	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	COL5A2	fibrillar_minor	71	4218	1.05515873665076	0.262580853374494	0.505765732859682	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	COL5A3	fibrillar_minor	71	6779	0.646767163380068	-0.0548825367945614	0.300677884710646	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	COL5A3	fibrillar_minor	71	4218	0.649632467642856	0.0548825367945614	0.328717695471741	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	COL11A1	fibrillar_minor	71	6779	0.00531696371972118	0.0709759042948218	0.00302229908707097	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	COL11A1	fibrillar_minor	71	4218	0.00132043110036671	-0.0709759042948217	0.000626999976642609	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	COL11A2	fibrillar_minor	71	6779	0.00512859965596633	0.131308293826394	0.00248058163405582	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	COL11A2	fibrillar_minor	71	4218	0.000350629229148808	-0.131308293826394	0.000169587033357346	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	SFTPC	ambient_tracer	71	6779	0.662044396070398	0.115742719839156	0.264752087035833	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	SFTPC	ambient_tracer	71	4218	0.645860919660243	-0.115742719839156	0.278490954767513	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	SFTPB	ambient_tracer	71	6779	0.37251307372142	0.0139967251523583	0.159926816793791	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	SFTPB	ambient_tracer	71	4218	0.357527459924492	-0.0139967251523584	0.163844309808479	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	SCGB1A1	ambient_tracer	71	6779	0.368610780770633	0.0673459345039513	0.168219236570742	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	SCGB1A1	ambient_tracer	71	4218	0.352289594277355	-0.0673459345039514	0.175521029720099	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	SCGB3A2	ambient_tracer	71	6779	0.147161190095654	0.00175254554356651	0.0685644716228745	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	SCGB3A2	ambient_tracer	71	4218	0.152539151796814	-0.00175254554356647	0.0769943023017718	cells split by AGTR1 detection (depth-confounded)
+AGTR1 undetected	PTPRC	ambient_tracer	71	6779	0.0735126108365186	0.0914788180089749	0.0331889739410468	cells split by AGTR1 detection (depth-confounded)
+AGTR1 detected	PTPRC	ambient_tracer	71	4218	0.049954933233147	-0.0914788180089749	0.0258761259094565	cells split by AGTR1 detection (depth-confounded)

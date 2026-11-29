@@ -1,0 +1,251 @@
+pericytes: 11680; AGTR1 count == 0 in 7314 (62.6%); detected in 4366
+genes displayed: 33 (ambient_tracer 5, basement_membrane 20, fibrillar_core 3, fibrillar_minor 5)
+cell-type pseudobulk vs bm_metadata, pericyte donor means: median r 0.926, max |diff| 1.53
+donors (>= 10 pericytes): 89 from 18 studies; tertile sizes 30/29/30
+                              quantity
+                                <char>
+1:                            n_donors
+2:                           n_studies
+3:             min_pericytes_per_donor
+4:  spearman_adj_rate_vs_NB_donor_BLUP
+5:                  n_donors_with_BLUP
+6:                     NB_fit_warnings
+7:          spearman_adj_rate_vs_depth
+8: spearman_detected_fraction_vs_depth
+9:        p_detected_fraction_vs_depth
+                                                                                                                                                         value
+                                                                                                                                                        <char>
+1:                                                                                                                                                          89
+2:                                                                                                                                                          18
+3:                                                                                                                                                          10
+4:                                                                                                                                                       0.950
+5:                                                                                                                                                          89
+6: iteration limit reached | Model failed to converge with max|grad| = 0.0199528 (tol = 0.002, component 1) See ?lme4::convergence and ?lme4::troubleshooting.
+7:                                                                                                                                                      -0.028
+8:                                                                                                                                                       0.535
+9:                                                                                                                                                    6.47e-08
+                     feature            family estimate  ci_lo  ci_hi p_value
+                      <char>            <char>    <num>  <num>  <num>   <num>
+ 1:                   COL4A1 basement_membrane   -0.015 -0.191  0.160  0.8640
+ 2:                   COL4A2 basement_membrane   -0.098 -0.272  0.076  0.2740
+ 3:                  COL15A1 basement_membrane   -0.172 -0.337 -0.007  0.0443
+ 4:                  COL18A1 basement_membrane   -0.057 -0.231  0.116  0.5180
+ 5:                    LAMA1 basement_membrane   -0.018 -0.130  0.095  0.7570
+ 6:                    LAMA2 basement_membrane    0.047 -0.130  0.224  0.6040
+ 7:                    LAMA3 basement_membrane    0.042 -0.122  0.206  0.6170
+ 8:                    LAMA4 basement_membrane   -0.114 -0.283  0.055  0.1890
+ 9:                    LAMA5 basement_membrane   -0.076 -0.257  0.104  0.4090
+10:                    LAMB1 basement_membrane    0.228  0.056  0.400  0.0111
+11:                    LAMB2 basement_membrane   -0.007 -0.185  0.170  0.9360
+12:                    LAMB3 basement_membrane   -0.167 -0.340  0.006  0.0617
+13:                    LAMB4 basement_membrane    0.036 -0.093  0.165  0.5840
+14:                    LAMC1 basement_membrane   -0.067 -0.235  0.101  0.4360
+15:                    LAMC2 basement_membrane   -0.123 -0.282  0.036  0.1320
+16:                    LAMC3 basement_membrane    0.216  0.040  0.392  0.0182
+17:                     NID1 basement_membrane    0.064 -0.110  0.237  0.4730
+18:                     NID2 basement_membrane   -0.040 -0.212  0.132  0.6470
+19:                    HSPG2 basement_membrane    0.071 -0.108  0.250  0.4420
+20:                     AGRN basement_membrane   -0.147 -0.307  0.013  0.0749
+21:                   COL1A1    fibrillar_core   -0.121 -0.289  0.048  0.1630
+22:                   COL1A2    fibrillar_core   -0.002 -0.170  0.166  0.9830
+23:                   COL3A1    fibrillar_core    0.009 -0.156  0.175  0.9120
+24:                   COL5A1   fibrillar_minor   -0.127 -0.294  0.040  0.1390
+25:                   COL5A2   fibrillar_minor   -0.119 -0.285  0.047  0.1650
+26:                   COL5A3   fibrillar_minor    0.177  0.002  0.352  0.0505
+27:                  COL11A1   fibrillar_minor    0.052 -0.050  0.154  0.3180
+28:                  COL11A2   fibrillar_minor   -0.063 -0.206  0.081  0.3930
+29:                    SFTPC    ambient_tracer    0.205  0.034  0.377  0.0211
+30:                    SFTPB    ambient_tracer    0.073 -0.105  0.250  0.4260
+31:                  SCGB1A1    ambient_tracer    0.135 -0.043  0.312  0.1400
+32:                  SCGB3A2    ambient_tracer   -0.074 -0.252  0.104  0.4160
+33:                    PTPRC    ambient_tracer   -0.005 -0.177  0.168  0.9570
+34:  basement_membrane_score       panel_score    0.039 -0.134  0.212  0.6620
+35: fibrillar_collagen_score       panel_score    0.001 -0.169  0.170  0.9950
+36:      fibrillar_ecm_score       panel_score    0.039 -0.130  0.209  0.6490
+37:       bm_minus_fibrillar       panel_score    0.070 -0.106  0.246  0.4380
+                     feature            family estimate  ci_lo  ci_hi p_value
+                      <char>            <char>    <num>  <num>  <num>   <num>
+     p_BH
+    <num>
+ 1: 0.909
+ 2: 0.684
+ 3: 0.295
+ 4: 0.761
+ 5: 0.841
+ 6: 0.761
+ 7: 0.761
+ 8: 0.539
+ 9: 0.761
+10: 0.182
+11: 0.936
+12: 0.300
+13: 0.761
+14: 0.761
+15: 0.439
+16: 0.182
+17: 0.761
+18: 0.761
+19: 0.761
+20: 0.300
+21: 0.489
+22: 0.983
+23: 0.983
+24: 0.274
+25: 0.274
+26: 0.253
+27: 0.393
+28: 0.393
+29: 0.106
+30: 0.532
+31: 0.350
+32: 0.532
+33: 0.957
+34: 0.883
+35: 0.995
+36: 0.883
+37: 0.883
+     p_BH
+    <num>
+                               quantity       value
+                                 <char>       <num>
+ 1:                          n_detected  4.3660e+03
+ 2:                        n_undetected  7.3140e+03
+ 3:             median_library_detected  2.5655e+03
+ 4:           median_library_undetected  1.8640e+03
+ 5:                 fold_median_library  1.3760e+00
+ 6:            wilcoxon_p_log10_library 4.4600e-211
+ 7:  detection_rate_lowest_depth_decile  1.2410e-01
+ 8: detection_rate_highest_depth_decile  6.1560e-01
+ 9:     matched_gene_rate_lowest_decile  1.3310e-01
+10:    matched_gene_rate_highest_decile  6.1430e-01
+detected/undetected units (>= 5 cells in both classes): 71 donors
+Key: <feature, family>
+                     feature            family estimate_sd_depth_adjusted
+                      <char>            <char>                      <num>
+ 1:                     AGRN basement_membrane              -0.2855182874
+ 2:                  COL11A1   fibrillar_minor              -0.2712337826
+ 3:                  COL11A2   fibrillar_minor              -0.2538226860
+ 4:                  COL15A1 basement_membrane              -0.3715407231
+ 5:                  COL18A1 basement_membrane              -0.0618336747
+ 6:                   COL1A1    fibrillar_core              -0.3965968889
+ 7:                   COL1A2    fibrillar_core              -0.0678019415
+ 8:                   COL3A1    fibrillar_core              -0.2974914481
+ 9:                   COL4A1 basement_membrane              -0.0940346975
+10:                   COL4A2 basement_membrane              -0.0198562613
+11:                   COL5A1   fibrillar_minor              -0.2072492979
+12:                   COL5A2   fibrillar_minor               0.0372593544
+13:                   COL5A3   fibrillar_minor              -0.0732939237
+14:                    HSPG2 basement_membrane               0.1802962756
+15:                    LAMA1 basement_membrane               0.2780159446
+16:                    LAMA2 basement_membrane               0.2513302419
+17:                    LAMA3 basement_membrane              -0.1404338902
+18:                    LAMA4 basement_membrane              -0.0937020117
+19:                    LAMA5 basement_membrane              -0.0419694047
+20:                    LAMB1 basement_membrane               0.1298356283
+21:                    LAMB2 basement_membrane              -0.1098168026
+22:                    LAMB3 basement_membrane              -0.1674448158
+23:                    LAMB4 basement_membrane               0.1105380334
+24:                    LAMC1 basement_membrane              -0.1687097532
+25:                    LAMC2 basement_membrane               0.2043515546
+26:                    LAMC3 basement_membrane               0.4796783188
+27:                     NID1 basement_membrane              -0.1329531905
+28:                     NID2 basement_membrane               0.0762435370
+29:                    PTPRC    ambient_tracer              -0.1513985266
+30:                  SCGB1A1    ambient_tracer              -0.0480547707
+31:                  SCGB3A2    ambient_tracer              -0.0264325376
+32:                    SFTPB    ambient_tracer               0.0008527562
+33:                    SFTPC    ambient_tracer               0.0432024784
+34:  basement_membrane_score       panel_score               0.0350670481
+35:       bm_minus_fibrillar       panel_score               0.3207372201
+36: fibrillar_collagen_score       panel_score              -0.2449280450
+37:      fibrillar_ecm_score       panel_score              -0.1021803084
+                     feature            family estimate_sd_depth_adjusted
+                      <char>            <char>                      <num>
+    estimate_sd_unadjusted p_BH_depth_adjusted p_BH_unadjusted
+                     <num>               <num>           <num>
+ 1:           -0.009377746        1.213579e-01    9.472664e-01
+ 2:           -0.259927475        2.509837e-01    2.925150e-01
+ 3:           -0.220447257        2.509837e-01    3.167166e-01
+ 4:           -0.108147762        1.860666e-02    5.645532e-01
+ 5:            0.221428881        6.352282e-01    9.593157e-02
+ 6:           -0.159568302        6.183021e-05    8.014055e-02
+ 7:            0.172982807        3.581796e-01    1.763782e-02
+ 8:           -0.082317250        6.183021e-05    1.434410e-01
+ 9:            0.048554390        5.211377e-01    7.322943e-01
+10:            0.112492510        8.406745e-01    4.423193e-01
+11:            0.052197540        1.487440e-01    6.792879e-01
+12:            0.304677766        6.643715e-01    9.651112e-04
+13:            0.007939899        6.018941e-01    9.278192e-01
+14:            0.274480582        3.828358e-01    7.127691e-02
+15:            0.201678940        6.460319e-02    1.162734e-01
+16:            0.364629725        1.860666e-02    3.727777e-05
+17:           -0.130732083        4.000979e-01    4.423193e-01
+18:            0.110129620        5.816929e-01    5.645532e-01
+19:           -0.009168450        8.208136e-01    9.472664e-01
+20:            0.268484032        2.741380e-01    8.534222e-04
+21:            0.025531972        5.816929e-01    9.472664e-01
+22:           -0.087735451        5.211377e-01    7.322943e-01
+23:            0.073153475        5.816929e-01    7.322943e-01
+24:            0.067149856        3.828358e-01    7.322943e-01
+25:            0.178217591        3.828358e-01    4.423193e-01
+26:            0.419918034        3.130402e-04    1.755190e-04
+27:            0.021001618        4.000979e-01    9.472664e-01
+28:            0.229778003        5.816929e-01    7.127691e-02
+29:           -0.206208873        7.068748e-01    5.967322e-01
+30:           -0.030753991        7.068748e-01    7.160295e-01
+31:            0.016720159        8.964210e-01    7.724669e-01
+32:           -0.023831561        9.848331e-01    7.160295e-01
+33:           -0.018839018        7.068748e-01    7.160295e-01
+34:            0.165590799        6.366423e-01    2.128308e-02
+35:            0.177334579        6.504398e-04    2.128308e-02
+36:           -0.065313684        3.373874e-03    3.711578e-01
+37:            0.021817044        1.377421e-01    6.555211e-01
+    estimate_sd_unadjusted p_BH_depth_adjusted p_BH_unadjusted
+                     <num>               <num>           <num>
+   median_unadjusted_sd median_depth_adjusted_sd n_BH_unadjusted
+                  <num>                    <num>           <int>
+1:            0.0596737              -0.08349797               5
+   n_BH_depth_adjusted n_genes
+                 <int>   <int>
+1:                   5      28
+wrote figureS_agtr1_depth_rows.{pdf,png} to /home/kynon/Projects/angiotensinII_lung/figures/mechanism
+
+Reproducibility information:
+R version 4.5.3 (2026-03-11)
+Platform: x86_64-conda-linux-gnu
+Running under: CachyOS
+
+Matrix products: default
+BLAS/LAPACK: /home/kynon/micromamba/envs/fig5_r/lib/libopenblasp-r0.3.34.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: America/Chicago
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] patchwork_1.3.2     ggplot2_4.0.3       lmerTest_3.2-1     
+[4] lme4_2.0-6          Matrix_1.7-5        data.table_1.18.6.1
+[7] optparse_1.8.2     
+
+loaded via a namespace (and not attached):
+ [1] gtable_0.3.6        dplyr_1.2.1         compiler_4.5.3     
+ [4] tidyselect_1.2.1    Rcpp_1.1.2          splines_4.5.3      
+ [7] scales_1.4.0        boot_1.3-32         lattice_0.23-1     
+[10] R6_2.6.1            labeling_0.4.3      generics_0.1.4     
+[13] rbibutils_2.4.1     MASS_7.3-66         tibble_3.3.1       
+[16] nloptr_2.2.1        minqa_1.2.8         pillar_1.11.1      
+[19] RColorBrewer_1.1-3  R.utils_2.13.0      rlang_1.3.0        
+[22] S7_0.2.2            cli_3.6.6           withr_3.0.3        
+[25] magrittr_2.0.5      Rdpack_2.6.6        grid_4.5.3         
+[28] lifecycle_1.0.5     nlme_3.1-170        R.oo_1.27.1        
+[31] R.methodsS3_1.8.2   reformulas_0.4.4    vctrs_0.7.3        
+[34] glue_1.8.1          farver_2.1.2        numDeriv_2016.8-1.1
+[37] tools_4.5.3         pkgconfig_2.0.3    

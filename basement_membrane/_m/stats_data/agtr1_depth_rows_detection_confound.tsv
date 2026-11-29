@@ -1,0 +1,11 @@
+quantity	value
+n_detected	4366
+n_undetected	7314
+median_library_detected	2565.5
+median_library_undetected	1864
+fold_median_library	1.376
+wilcoxon_p_log10_library	4.46e-211
+detection_rate_lowest_depth_decile	0.1241
+detection_rate_highest_depth_decile	0.6156
+matched_gene_rate_lowest_decile	0.1331
+matched_gene_rate_highest_decile	0.6143
