@@ -1,0 +1,4 @@
+source	target	ligand_complex	receptor_complex	magnitude_rank	supported_if_it_were_a_ligand
+Vascular smooth muscle	Adventitial fibroblasts	AGT	AGTR1	0.145794694047772	FALSE
+Vascular smooth muscle	Alveolar fibroblasts	AGT	AGTR1	0.312275672376155	FALSE
+Vascular smooth muscle	Pericytes	AGT	AGTR1	0.664498029825122	FALSE

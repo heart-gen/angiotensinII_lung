@@ -1,0 +1,74 @@
+cells: 11680 | donors: 194
+   pericyte_state n_cells n_donors    pt_min     pt_q25  pt_median     pt_q75
+            <int>   <int>    <int>     <num>      <num>      <num>      <num>
+1:              0    5864      122 0.0000000 0.03746673 0.05099315 0.06946994
+2:              2    1396      111 0.0351819 0.13843312 0.16645107 0.20016583
+3:              3     457       85 0.0772285 0.24171244 0.31855503 0.38921002
+4:              4     220       65 0.1879203 0.28819588 0.41846777 0.58018929
+5:              5     113       47 0.3603165 0.58792293 0.63415754 0.71556270
+6:              1    3630      113 0.3777195 0.79511973 0.84623788 0.88568742
+      pt_max pt_median_of_donor_medians n_donors_ge_min_cells
+       <num>                      <num>                 <int>
+1: 0.3290656                  0.0518797                    64
+2: 0.6145206                  0.1689822                    45
+3: 0.7011413                  0.3123173                    21
+4: 0.7696912                  0.3061946                    13
+5: 0.8758540                  0.5906879                     4
+6: 1.0000000                  0.8248971                    67
+  glmer.nb failed for cell_state_2; falling back to Poisson + OLRE
+  glmer.nb failed for cell_state_3; falling back to Poisson + OLRE
+                 spec  predictor         model     estimate         SE
+               <char>     <char>        <char>        <num>      <num>
+ 1:      cell_overall      dpt_z       NB GLMM -0.015991847 0.02834719
+ 2:      cell_mundlak pt_between       NB GLMM -0.321833974 0.11008779
+ 3:      cell_mundlak  pt_within       NB GLMM -0.003392356 0.02881743
+ 4: cell_within_state      dpt_z       NB GLMM -0.023967204 0.09242360
+ 5:      cell_state_0      dpt_z       NB GLMM -0.086778475 0.21358759
+ 6:      cell_state_2      dpt_z  Poisson+OLRE  0.299708242 0.24494239
+ 7:      cell_state_3      dpt_z  Poisson+OLRE  0.043654349 0.20959524
+ 8:      cell_state_1      dpt_z       NB GLMM -0.092782543 0.17392621
+ 9:        pseudobulk  mean_pt_z       NB GLMM  0.052621239 0.05237486
+10:         detection  mean_pt_z binomial GLMM  0.013276372 0.04611301
+        p_value       p_BH n_units n_donors
+          <num>      <num>   <int>    <int>
+ 1: 0.572657349 0.90629040   11680      194
+ 2: 0.003461979 0.03461979   11680      194
+ 3: 0.906290396 0.90629040   11680      194
+ 4: 0.795389049 0.90629040   11680      194
+ 5: 0.684529621 0.90629040    5864      122
+ 6: 0.221108199 0.90629040    1396      111
+ 7: 0.835010892 0.90629040     457       85
+ 8: 0.593715721 0.90629040    3630      113
+ 9: 0.315039364 0.90629040     214       95
+10: 0.773416021 0.90629040     214       95
+
+Reproducibility information:
+R version 4.5.3 (2026-03-11)
+Platform: x86_64-conda-linux-gnu
+Running under: CachyOS
+
+Matrix products: default
+BLAS/LAPACK: /home/kynon/micromamba/envs/fig5_r/lib/libopenblasp-r0.3.34.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: America/Chicago
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] lme4_2.0-6          Matrix_1.7-5        data.table_1.18.6.1
+[4] optparse_1.8.2     
+
+loaded via a namespace (and not attached):
+ [1] lattice_0.23-1    splines_4.5.3     R.utils_2.13.0    Rdpack_2.6.6     
+ [5] R.methodsS3_1.8.2 nloptr_2.2.1      grid_4.5.3        reformulas_0.4.4 
+ [9] compiler_4.5.3    R.oo_1.27.1       boot_1.3-32       rbibutils_2.4.1  
+[13] tools_4.5.3       nlme_3.1-170      minqa_1.2.8       Rcpp_1.1.2       
+[17] MASS_7.3-66      
