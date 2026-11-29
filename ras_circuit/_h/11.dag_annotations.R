@@ -27,7 +27,6 @@ mx  <- read_req(SD("matrix_vs_at1r.tsv"))
 cnt <- read_req(SD("at1r_vs_agtr1_count.tsv"))[model == "NB GLMM" & spec == "primary" &
                                                  score == "at1r_response_score"]
 glo <- read_req(SD("niche_affinity_global.tsv"))[arm == "primary"]
-prg <- read_req(SD("at1r_vs_programs.tsv"))
 nn  <- read_req(file.path(opt$nichenet, "outgoing_nichenet_summary.tsv"))[status == "run"]
 dv  <- read_req(SD("outgoing_donor_validation.tsv"))[spec == "primary"]
 
@@ -82,10 +81,12 @@ ann[[length(ann) + 1]] <- row_edge("Peri_AT1R_response", "matrix", NA_real_, NA_
 
 ## ---- the matrix endpoints, separately ---------------------------------------------
 ## The claim is the CONTRAST; the two arms are shown so the reader can see which side
-## moves. Fibrillar rises, basement membrane does not.
+## moves. Fibrillar rises, basement membrane does not. The fibrillar arm is printed
+## WITHOUT a significance mark: 06 fits a matched null for the contrast and for BM alone
+## only, and a single-score model read against zero is not a claim (see 06's header).
 fib <- mx[spec == "_fib_alone"]; bm <- mx[spec == "_bm_alone"]
 ann[[length(ann) + 1]] <- row_edge("matrix", "FIB", fib$estimate, fib$p_value, "raw", "beta", "E",
-                                   sprintf("beta %s%s", num(fib$estimate), star(fib$p_value)))
+                                   sprintf("beta %s", num(fib$estimate)))
 ann[[length(ann) + 1]] <- row_edge("matrix", "BM", bm$estimate, bm$p_value, "raw", "beta", "E",
                                    sprintf("beta %s n.s.", num(bm$estimate)))
 
@@ -152,7 +153,6 @@ setorderv(A, c("evidence_panel", "from", "to"))
 ## ---- panel-level notes ---------------------------------------------------------------
 vs <- E("VSMC_AGT", "Peri_AGTR1")
 ac <- E("Peri_ACE2", "Peri_AT1R_response")
-bmp <- prg[program == "basement_membrane_score"]
 N <- rbindlist(list(
     data.table(id = "forbidden", show_in_panel = TRUE, text = sprintf(
         "AGT -> AGTR1 is not an edge (substrate, not ligand); tested as a control: rho %s, n.s.",
@@ -161,9 +161,9 @@ N <- rbindlist(list(
         "AGTR1 abundance is not AT1R activity: count model beta %s against a matched-null centre of %s (p_emp %s)",
         num(cnt$estimate), num(cnt$null_mean), formatC(cnt$p_emp, digits = 2, format = "g"))),
     data.table(id = "matrix_balance", show_in_panel = TRUE, text = sprintf(
-        "matrix balance BM - fibrillar: beta %s against its matched null (p_emp %s); donor rho %s",
+        "matrix balance BM - fibrillar: beta %s against its matched null (p_emp %s)",
         num(mx[spec == "primary", estimate]),
-        formatC(mx[spec == "primary", p_emp], digits = 2, format = "g"), num(bmp$rho))),
+        formatC(mx[spec == "primary", p_emp], digits = 2, format = "g"))),
     data.table(id = "ace2_not_antagonistic", show_in_panel = TRUE, text = sprintf(
         "the counter-regulatory arm does not oppose the response: pericyte ACE2 -> response rho %s%s, against its prior sign",
         num(ac$partial_rho), star(ac$p_BH))),

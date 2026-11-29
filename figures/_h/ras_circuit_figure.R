@@ -52,7 +52,7 @@ CELL_SHORT <- c("Vascular smooth muscle" = "VSMC", "Alveolar fibroblasts" = "Alv
 NODE_LAB <- c(Peri_AT1R_response = "AT1R\nresponse", contractile = "Contractile",
               inflammatory = "Inflammatory", activated_migratory = "Activated /\nmigratory",
               matrix = "Matrix\nremodelling",
-              BM = "Basement\nmembrane", FIB = "Fibrillar\nECM",
+              BM = "Basement\nmembrane", FIB = "Fibrillar\ncollagen",
               out_EC = "Capillary\nEC", out_FIB = "Fibroblasts", out_EPI = "AT1 / AT2",
               EC_readout = "EC barrier\nprogramme",
               AngI = "Ang I", AngII = "Ang II", Ang17 = "Ang 1-7")

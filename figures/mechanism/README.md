@@ -358,8 +358,9 @@ inference from panel F rather than a donor-level fit, **vermillion** = the estim
 doubles as the map of C–F onto the circuit: the two composite indices on the arrow into the
 response (ρ = +0.29, +0.30), the null *AGTR1* → response edge (+0.02), the three response
 branches (contractile +0.24, inflammatory +0.24, activated/migratory +0.53), the split matrix
-endpoint (fibrillar β = +0.47, basement membrane +0.10 n.s., with the claimed contrast
-−0.51 quoted underneath), the response → **EC barrier programme** edge (+0.33, the one
+endpoint (fibrillar collagen β = +0.47, carrying no significance mark because this
+single-score model has no matched null; basement membrane +0.10 n.s.; and the claimed
+contrast, mixed-model β = −0.51, quoted underneath), the response → **EC barrier programme** edge (+0.33, the one
 cross-cell consequence with a donor-level model behind it; the matrix balance does *not*
 carry it, BM−fibrillar → barrier being +0.14, BH = 0.23) and the top pericyte ligand of each
 outgoing edge (*COL4A1*/*SEMA5A* to epithelium, *PTN*/*COL18A1* to capillary endothelium,
@@ -385,7 +386,10 @@ BH = 0.020) and the processing index (ρ = 0.302, BH = 0.018) both predict the p
 AT1R-response programme, whereas **pericyte *AGTR1* abundance does not** (ρ = 0.017,
 *P* = 0.88). The response in turn predicts activated/migratory (0.528), contractile (0.243)
 and inflammatory (0.240) programmes, the basement-membrane−fibrillar contrast (−0.526) and
-the endothelial barrier readout (0.330), all BH ≤ 0.03. Every implied conditional
+the endothelial barrier readout (0.330), all BH ≤ 0.03. The contrast falls because
+**fibrillar collagen rises, not because basement membrane falls** (panel E). Its two
+reported values are different estimators: the donor-level partial Spearman ρ = −0.526
+here and the mixed-model β = −0.515 on donor × state units in panels A and E. Every implied conditional
 independence is null (|ρ| ≤ 0.159, BH ≥ 0.59), including *AGT* → *AGTR1* (ρ = 0.013). Bars
 are 95% donor-bootstrap intervals; leave-one-dataset-out sign consistency is 1.00 for all
 allowed edges except the null *AGTR1* edge. Pericyte *ACE2* also predicts the response
@@ -404,7 +408,8 @@ basement-membrane−fibrillar contrast falls steeply with the response programme
 (β = −0.515, *P* = 9.8 × 10⁻¹³; null centre −0.107 ± 0.019, empirical *P* = 0.001), and the
 effect survives adjustment for the ambient tracer (−0.522), a depth spline (−0.508) and the
 alternative fibrillar-ECM contrast (−0.543). The decomposition shows the contrast is carried
-by **fibrillar ECM** (+0.473, *P* = 3.2 × 10⁻¹¹) with basement membrane flat (+0.098,
+by **fibrillar collagen** (+0.473, *P* = 3.2 × 10⁻¹¹; no matched null was fitted for this
+single-score model) with basement membrane flat (+0.098,
 *P* = 0.19; empirical *P* = 0.74), so the claim is made on the contrast only. Within donors
 the same sign holds (median ρ = −0.059, *P* = 4.6 × 10⁻⁴; −0.064 partialled on depth and
 tracer). **(F)** Communication in both directions. Counting supported LIANA edges in Healthy

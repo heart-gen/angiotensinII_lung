@@ -87,7 +87,7 @@ N <- list(
     list("activated_migratory", "activated / migratory", "Pericytes", NA, "response_branch", 7, 2.0),
     list("matrix", "matrix remodelling", "Pericytes", NA, "response_branch", 7, 1.6),
     list("BM", "basement membrane", "Pericytes", NA, "matrix", 8, 2.2),
-    list("FIB", "fibrillar ECM", "Pericytes", NA, "matrix", 8, 1.2),
+    list("FIB", "fibrillar collagen", "Pericytes", NA, "matrix", 8, 1.2),
     list("out_EC", "capillary EC", NA, NA, "neighbor", 9, 3),
     ## The barrier programme is measured IN the capillary endothelium, and it is the
     ## child of the response in the fitted DAG below, so it is a node of its own rather
