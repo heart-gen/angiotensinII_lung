@@ -69,11 +69,22 @@ coords <- fread(P("figures", "_m", "pericyte_umap_coords.tsv.gz"))
 meta <- fread(P("pericyte_states", "_m", "pericytes_states_metadata.tsv.gz"))
 setnames(meta, 1, "barcode")
 df <- merge(coords, meta, by = "barcode")
-if (!"dpt_pseudotime" %in% names(df)) {
-    cm <- fread(P("pericyte_states", "_m", "continuum_metadata.tsv.gz"))
-    setnames(cm, 1, "barcode")
-    df <- merge(df, cm[, .(barcode, dpt_pseudotime)], by = "barcode")
-}
+## Pseudotime ALWAYS comes from continuum_metadata.tsv.gz (02.continuum_dpt.py, rooted at
+## the vascular-stabilizing centroid). The coords export can carry a dpt_pseudotime column
+## copied from pericyte_states.h5ad obs, which predates the re-rooting (vascular-stabilizing
+## cells at 1.0); drawing that one is how the pseudotime UMAP shipped inverted relative to
+## the trend and re-rooting panels (collaborator figure, 2026-11-15).
+if ("dpt_pseudotime" %in% names(df)) df[, dpt_pseudotime := NULL]
+cm <- fread(P("pericyte_states", "_m", "continuum_metadata.tsv.gz"))
+setnames(cm, 1, "barcode")
+df <- merge(df, cm[, .(barcode, dpt_pseudotime)], by = "barcode")
+if (nrow(df) != nrow(coords))
+    stop("continuum_metadata does not cover the UMAP cells: ", nrow(df), " of ", nrow(coords))
+pt_med <- df[, .(m = median(dpt_pseudotime)), by = state_program]
+if (pt_med[state_program == "vascular_stabilizing", m] >=
+    pt_med[state_program == "basement_membrane", m])
+    stop("pseudotime is not rooted at the vascular-stabilizing pole (median ",
+         "vascular-stabilizing >= basement-membrane); refusing to draw the superseded root.")
 df <- df %>%
     mutate(cluster = factor(paste0("P", pericyte_state), levels = CLUST_ORDER),
            program = factor(state_program, levels = PROG_ORDER))

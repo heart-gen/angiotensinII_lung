@@ -119,7 +119,9 @@ rt[, root_label := factor(root_label, levels = root_order)]
 pC <- ggplot(rt, aes(root_label, feat_factor(feature), fill = spearman_rho)) +
     geom_tile(colour = "white", linewidth = 0.4) +
     scale_y_discrete(labels = FEAT_LABS) +
-    labs(x = "Alternative root", y = NULL) +
+    ## Each column is a different START cell, so rho < 0 on a program's own column is
+    ## expected: a score is highest at pseudotime 0 when the root sits in that program.
+    labs(x = "Pseudotime root cell (cluster or program the root was drawn from)", y = NULL) +
     theme_ms() + fill_rho +
     theme(axis.text.x = element_text(angle = 45, hjust = 1, size = 5.8),
           axis.text.y = element_text(size = 6.5),

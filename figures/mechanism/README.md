@@ -187,6 +187,28 @@ raw row alone would invite exactly the reading D refutes. Together: where *AGTR1
 it is a compartment label not a state marker (D), and how the compartment is organized along the
 basement-membrane axis (E–F).
 
+### `figure_pericyte_programs` — Composite of the pericyte-program panels (manuscript Figure 2, Nov 2026 layout)
+
+Written by `figures/_h/pericyte_programs_composite.R` (2026-11-21). It draws no panel of its
+own: each source script is evaluated with its `save_fig()` calls skipped and the named panel
+objects are assembled, so a panel cannot drift from its source figure.
+
+| Panel | Source script | Object | Content |
+|---|---|---|---|
+| A–C | `pericyte_layer_figure.R` | `pA`, `pB`, `pC` | subcluster, *AGTR1* expression and dominant-program UMAPs |
+| D | `pericyte_layer_figure.R` | `pE` | diffusion pseudotime UMAP |
+| E | `continuum_stability_figure.R` | `pB` | donor-level ρ across the 18 parameter settings |
+| F | `continuum_stability_figure.R` | `pC` | donor-level ρ after re-rooting (columns are root cells) |
+| G | `ras_circuit_figure.R` | `pC` | DAG-restricted partial Spearman correlations |
+
+The layout reproduces the composite the collaborator assembled by hand (combined-figures PDF,
+2026-11-15). Her panel D carried the superseded pseudotime root (vascular-stabilizing cells at
+1.0). Panel D here uses `continuum_metadata.tsv.gz` (vascular-stabilizing median 0.06,
+activated/migratory 0.42, basement-membrane 0.83), and `pericyte_layer_figure.R` now refuses
+to draw a pseudotime whose vascular-stabilizing median is not below the basement-membrane
+median. Legends for the individual panels are under their source figures. A 300 dpi PNG
+(`figure_pericyte_programs.300dpi.png`) is written beside the standard 350 dpi export.
+
 ### `figure_ccc_nichenet` — Niche signaling drives pericyte target programs
 
 #### Manuscript legend (submission version, 2026-10-06)

@@ -1,0 +1,67 @@
+figure_ras_circuit + figureS_ras_circuit_robustness written
+Warning messages:
+1: The `label.size` argument of `geom_label()` is deprecated as of ggplot2 3.5.0.
+ℹ Please use the `linewidth` argument instead. 
+2: `geom_errorbarh()` was deprecated in ggplot2 4.0.0.
+ℹ Please use the `orientation` argument of `geom_errorbar()` instead. 
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+Wrote figure_pericyte_programs to /home/kynon/Projects/angiotensinII_lung/figures/mechanism 
+
+Reproducibility information:
+─ Session info ───────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.5.3 (2026-03-11)
+ os       CachyOS
+ system   x86_64, linux-gnu
+ ui       X11
+ language
+ collate  C.UTF-8
+ ctype    C.UTF-8
+ tz       America/Chicago
+ date     2026-11-21
+ pandoc   3.11 @ /usr/bin/pandoc
+ quarto   1.9.37 @ /usr/bin/quarto
+
+─ Packages ───────────────────────────────────────────────────────────────────
+ package      * version  date (UTC) lib source
+ cli            3.6.6    2026-04-09 [1] CRAN (R 4.5.3)
+ data.table   * 1.18.6.1 2026-08-24 [1] CRAN (R 4.5.3)
+ dplyr        * 1.2.1    2026-04-03 [1] CRAN (R 4.5.3)
+ farver         2.1.2    2024-05-13 [1] CRAN (R 4.5.1)
+ generics       0.1.4    2025-05-09 [1] CRAN (R 4.5.1)
+ ggplot2      * 4.0.3    2026-04-22 [1] CRAN (R 4.5.3)
+ glue           1.8.1    2026-04-17 [1] CRAN (R 4.5.3)
+ gtable         0.3.6    2024-10-25 [1] CRAN (R 4.5.1)
+ labeling       0.4.3    2023-08-29 [1] CRAN (R 4.5.1)
+ lifecycle      1.0.5    2026-01-08 [1] CRAN (R 4.5.2)
+ magrittr       2.0.5    2026-04-04 [1] CRAN (R 4.5.3)
+ patchwork    * 1.3.2    2025-08-25 [1] CRAN (R 4.5.1)
+ pillar         1.11.1   2025-09-17 [1] CRAN (R 4.5.1)
+ pkgconfig      2.0.3    2019-09-22 [1] CRAN (R 4.5.1)
+ purrr          1.2.2    2026-04-10 [1] CRAN (R 4.5.3)
+ R.methodsS3    1.8.2    2022-06-13 [1] CRAN (R 4.5.1)
+ R.oo           1.27.1   2025-05-02 [1] CRAN (R 4.5.1)
+ R.utils        2.13.0   2025-02-24 [1] CRAN (R 4.5.1)
+ R6             2.6.1    2025-02-15 [1] CRAN (R 4.5.1)
+ RColorBrewer   1.1-3    2022-04-03 [1] CRAN (R 4.5.1)
+ rlang          1.3.0    2026-07-05 [1] CRAN (R 4.5.3)
+ S7             0.2.2    2026-04-22 [1] CRAN (R 4.5.3)
+ scales         1.4.0    2025-04-24 [1] CRAN (R 4.5.1)
+ sessioninfo    1.2.4    2026-06-04 [1] CRAN (R 4.5.3)
+ svglite        2.2.2    2025-10-21 [1] CRAN (R 4.5.1)
+ systemfonts    1.3.2    2026-03-05 [1] CRAN (R 4.5.2)
+ textshaping    1.0.5    2026-03-06 [1] CRAN (R 4.5.2)
+ tibble         3.3.1    2026-01-11 [1] CRAN (R 4.5.2)
+ tidyr        * 1.3.2    2025-12-19 [1] CRAN (R 4.5.2)
+ tidyselect     1.2.1    2024-03-11 [1] CRAN (R 4.5.1)
+ vctrs          0.7.3    2026-04-11 [1] CRAN (R 4.5.3)
+ viridisLite    0.4.3    2026-02-04 [1] CRAN (R 4.5.2)
+ withr          3.0.3    2026-06-19 [1] CRAN (R 4.5.3)
+
+ [1] /home/kynon/micromamba/envs/fig5_r/lib/R/library
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────
