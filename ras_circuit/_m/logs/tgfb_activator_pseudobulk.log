@@ -1,0 +1,50 @@
+2026-11-29 08:15:53,199 [INFO] Opened ../../cell_communication/_m/ccc_niche.h5ad (423007 x 55329)
+2026-11-29 08:15:53,380 [INFO] Normalization check passed (median expm1 row-sum 10000.00)
+2026-11-29 08:15:53,384 [INFO] Aggregating 12/12 genes
+2026-11-29 08:15:54,565 [INFO]   aggregated 20000/423007 cells
+2026-11-29 08:15:55,194 [INFO]   aggregated 40000/423007 cells
+2026-11-29 08:15:55,735 [INFO]   aggregated 60000/423007 cells
+2026-11-29 08:15:56,220 [INFO]   aggregated 80000/423007 cells
+2026-11-29 08:15:56,577 [INFO]   aggregated 100000/423007 cells
+2026-11-29 08:15:56,899 [INFO]   aggregated 120000/423007 cells
+2026-11-29 08:15:57,240 [INFO]   aggregated 140000/423007 cells
+2026-11-29 08:15:57,697 [INFO]   aggregated 160000/423007 cells
+2026-11-29 08:15:58,014 [INFO]   aggregated 180000/423007 cells
+2026-11-29 08:15:58,337 [INFO]   aggregated 200000/423007 cells
+2026-11-29 08:15:58,650 [INFO]   aggregated 220000/423007 cells
+2026-11-29 08:15:58,968 [INFO]   aggregated 240000/423007 cells
+2026-11-29 08:15:59,280 [INFO]   aggregated 260000/423007 cells
+2026-11-29 08:15:59,596 [INFO]   aggregated 280000/423007 cells
+2026-11-29 08:15:59,910 [INFO]   aggregated 300000/423007 cells
+2026-11-29 08:16:00,222 [INFO]   aggregated 320000/423007 cells
+2026-11-29 08:16:00,529 [INFO]   aggregated 340000/423007 cells
+2026-11-29 08:16:00,843 [INFO]   aggregated 360000/423007 cells
+2026-11-29 08:16:01,156 [INFO]   aggregated 380000/423007 cells
+2026-11-29 08:16:01,465 [INFO]   aggregated 400000/423007 cells
+2026-11-29 08:16:01,776 [INFO]   aggregated 420000/423007 cells
+2026-11-29 08:16:01,864 [INFO]   aggregated 423007/423007 cells
+2026-11-29 08:16:02,350 [INFO] Wrote tgfb_activator_pseudobulk.tsv.gz: 5811 units x 31 cols
+2026-11-29 08:16:02,352 [INFO] Units per group (n_cells >= 5):
+ccc_group
+DC2                          353
+Interstitial macrophages     344
+Classical monocytes          339
+Alveolar macrophages         338
+Non-classical monocytes      264
+AT2_AGTR2undet               257
+Mast cells                   238
+Lymphatic EC                 203
+Transitional Club-AT2        203
+EC general capillary         199
+AT1                          196
+EC venous systemic           190
+Adventitial fibroblasts      184
+Alveolar fibroblasts         176
+Vascular smooth muscle       168
+EC venous pulmonary          158
+EC aerocyte capillary        137
+Peribronchial fibroblasts    133
+AT2_AGTR2det                 118
+Pericytes                    105
+Myofibroblasts                61
+Subpleural fibroblasts        12

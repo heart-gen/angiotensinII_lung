@@ -1,0 +1,121 @@
+Key: <gene>
+      gene           role                 ccc_group n_units mean_expr
+    <char>         <char>                    <char>   <int>     <num>
+ 1:  FURIN       protease              AT2_AGTR2det     118     0.615
+ 2:  FURIN       protease       Classical monocytes     339     0.606
+ 3:  FURIN       protease  Interstitial macrophages     344     0.561
+ 4:  ITGAV       integrin      EC general capillary     199     1.178
+ 5:  ITGAV       integrin       EC venous pulmonary     158     1.102
+ 6:  ITGAV       integrin Peribronchial fibroblasts     133     0.979
+ 7:  ITGB1       integrin    Vascular smooth muscle     168     1.947
+ 8:  ITGB1       integrin       EC venous pulmonary     158     1.735
+ 9:  ITGB1       integrin Peribronchial fibroblasts     133     1.711
+10:  ITGB5       integrin Peribronchial fibroblasts     133     0.931
+11:  ITGB5       integrin      Alveolar fibroblasts     176     0.779
+12:  ITGB5       integrin   Adventitial fibroblasts     184     0.778
+13:  ITGB6       integrin            AT2_AGTR2undet     257     1.431
+14:  ITGB6       integrin                       AT1     196     1.426
+15:  ITGB6       integrin              AT2_AGTR2det     118     1.401
+16:  ITGB8       integrin      Alveolar macrophages     338     0.697
+17:  ITGB8       integrin     Transitional Club-AT2     203     0.398
+18:  ITGB8       integrin Peribronchial fibroblasts     133     0.339
+19: LRRC32 latent_complex       EC venous pulmonary     158     1.253
+20: LRRC32 latent_complex      EC general capillary     199     1.245
+21: LRRC32 latent_complex        EC venous systemic     190     0.814
+22:  LTBP1 latent_complex Peribronchial fibroblasts     133     1.753
+23:  LTBP1 latent_complex    Vascular smooth muscle     168     1.389
+24:  LTBP1 latent_complex   Adventitial fibroblasts     184     1.296
+25:  LTBP3 latent_complex Peribronchial fibroblasts     133     1.053
+26:  LTBP3 latent_complex   Adventitial fibroblasts     184     0.927
+27:  LTBP3 latent_complex      Alveolar fibroblasts     176     0.894
+28:   MMP2       protease Peribronchial fibroblasts     133     2.171
+29:   MMP2       protease   Adventitial fibroblasts     184     1.911
+30:   MMP2       protease      Alveolar fibroblasts     176     1.873
+31:   MMP9       protease  Interstitial macrophages     344     0.472
+32:   MMP9       protease                       DC2     353     0.274
+33:   MMP9       protease       Classical monocytes     339     0.248
+34:  THBS1  matricellular       Classical monocytes     339     1.876
+35:  THBS1  matricellular      Alveolar fibroblasts     176     1.840
+36:  THBS1  matricellular   Adventitial fibroblasts     184     1.385
+      gene           role                 ccc_group n_units mean_expr
+    <char>         <char>                    <char>   <int>     <num>
+response / TGF-beta activity nodes: EXACT (cell-level means from the response metadata, as 07)
+pericyte score nodes: 89 donors (>= 10 pericytes); unit coverage of their cells: median 94%, min 57%
+07 reproduced (max |diff| = 0.0000; response nodes exact)
+                                   family                 from                   to                             given    rho    lo    hi        p       BH n_donors
+                                   <char>               <char>               <char>                            <char>  <num> <num> <num>    <num>    <num>    <int>
+ 1:            activator_to_tgfb_activity Peri_activator_index         progeny_TGFb                                    0.428  0.22  0.60 2.81e-05 0.001340       89
+ 2:            activator_to_tgfb_activity Peri_activator_index             tf_SMAD2                                    0.126 -0.08  0.32 2.41e-01 0.463000       89
+ 3:            activator_to_tgfb_activity Peri_activator_index             tf_SMAD3                                    0.346  0.13  0.51 8.89e-04 0.009930       89
+ 4:            activator_to_tgfb_activity      activator_index         progeny_TGFb                                    0.107 -0.12  0.31 3.25e-01 0.578000       86
+ 5:            activator_to_tgfb_activity      activator_index             tf_SMAD2                                    0.077 -0.16  0.29 4.82e-01 0.723000       86
+ 6:            activator_to_tgfb_activity      activator_index             tf_SMAD3                                    0.150 -0.06  0.35 1.69e-01 0.380000       86
+ 7:            activator_to_tgfb_activity       integrin_index         progeny_TGFb                                    0.143 -0.11  0.38 2.09e-01 0.418000       79
+ 8:            activator_to_tgfb_activity       integrin_index             tf_SMAD2                                   -0.098 -0.32  0.14 3.91e-01 0.646000       79
+ 9:            activator_to_tgfb_activity       integrin_index             tf_SMAD3                                   -0.056 -0.29  0.16 6.25e-01 0.833000       79
+10:            activator_to_tgfb_activity latent_complex_index         progeny_TGFb                                   -0.014 -0.24  0.20 9.00e-01 0.919000       80
+11:            activator_to_tgfb_activity latent_complex_index             tf_SMAD2                                   -0.019 -0.24  0.21 8.70e-01 0.919000       80
+12:            activator_to_tgfb_activity latent_complex_index             tf_SMAD3                                   -0.053 -0.29  0.19 6.43e-01 0.834000       80
+13:           activator_to_angII_response Peri_activator_index   Peri_AT1R_response                                    0.440  0.27  0.59 1.56e-05 0.000125       89
+14:           activator_to_angII_response      activator_index   Peri_AT1R_response                                    0.217  0.02  0.40 4.49e-02 0.103000       86
+15:           activator_to_angII_response       integrin_index   Peri_AT1R_response                                    0.040 -0.18  0.26 7.28e-01 0.776000       79
+16:           activator_to_angII_response latent_complex_index   Peri_AT1R_response                                    0.013 -0.23  0.25 9.08e-01 0.908000       80
+17: activator_to_angII_response_given_RAS Peri_activator_index   Peri_AT1R_response AGT_source_index+processing_index  0.333  0.11  0.52 3.09e-03 0.016500       79
+18: activator_to_angII_response_given_RAS      activator_index   Peri_AT1R_response AGT_source_index+processing_index  0.161 -0.05  0.35 1.61e-01 0.235000       79
+19: activator_to_angII_response_given_RAS       integrin_index   Peri_AT1R_response AGT_source_index+processing_index -0.003 -0.27  0.24 9.80e-01 0.980000       73
+20: activator_to_angII_response_given_RAS latent_complex_index   Peri_AT1R_response AGT_source_index+processing_index -0.072 -0.32  0.18 5.43e-01 0.621000       76
+21: RAS_to_angII_response_given_activator     AGT_source_index   Peri_AT1R_response              Peri_activator_index  0.186 -0.01  0.38 9.68e-02 0.096800       82
+22: RAS_to_angII_response_given_activator     AGT_source_index   Peri_AT1R_response                   activator_index  0.236  0.02  0.44 3.38e-02 0.038600       82
+23: RAS_to_angII_response_given_activator     AGT_source_index   Peri_AT1R_response                    integrin_index  0.252  0.03  0.48 3.01e-02 0.038600       75
+24: RAS_to_angII_response_given_activator     AGT_source_index   Peri_AT1R_response              latent_complex_index  0.259  0.03  0.47 2.23e-02 0.035700       79
+25: RAS_to_angII_response_given_activator     processing_index   Peri_AT1R_response              Peri_activator_index  0.277  0.05  0.49 1.09e-02 0.021700       85
+26: RAS_to_angII_response_given_activator     processing_index   Peri_AT1R_response                   activator_index  0.343  0.11  0.54 1.58e-03 0.012600       83
+27: RAS_to_angII_response_given_activator     processing_index   Peri_AT1R_response                    integrin_index  0.306  0.07  0.53 7.26e-03 0.021700       77
+28: RAS_to_angII_response_given_activator     processing_index   Peri_AT1R_response              latent_complex_index  0.299  0.06  0.51 8.75e-03 0.021700       77
+29:                   activator_to_matrix Peri_activator_index                   BM                                    0.261  0.06  0.45 1.36e-02 0.032500       89
+30:                   activator_to_matrix Peri_activator_index         BM_minus_FIB                                   -0.314 -0.53 -0.09 2.73e-03 0.013200       89
+31:                   activator_to_matrix Peri_activator_index                  FIB                                    0.450  0.25  0.62 9.61e-06 0.000115       89
+32:                   activator_to_matrix      activator_index                   BM                                    0.313  0.10  0.50 3.29e-03 0.013200       86
+33:                   activator_to_matrix      activator_index         BM_minus_FIB                                    0.004 -0.19  0.22 9.73e-01 0.973000       86
+34:                   activator_to_matrix      activator_index                  FIB                                    0.228 -0.01  0.44 3.46e-02 0.069200       86
+35:                   activator_to_matrix       integrin_index                   BM                                    0.308  0.09  0.51 5.75e-03 0.017200       79
+36:                   activator_to_matrix       integrin_index         BM_minus_FIB                                    0.008 -0.18  0.21 9.42e-01 0.973000       79
+37:                   activator_to_matrix       integrin_index                  FIB                                    0.196 -0.04  0.40 8.35e-02 0.143000       79
+38:                   activator_to_matrix latent_complex_index                   BM                                    0.178 -0.07  0.39 1.15e-01 0.172000       80
+39:                   activator_to_matrix latent_complex_index         BM_minus_FIB                                    0.084 -0.12  0.30 4.60e-01 0.613000       80
+40:                   activator_to_matrix latent_complex_index                  FIB                                    0.071 -0.18  0.29 5.33e-01 0.639000       80
+41:               RAS_supply_vs_activator     AGT_source_index Peri_activator_index                                    0.186 -0.03  0.40 6.87e-02 0.549000       97
+42:               RAS_supply_vs_activator     AGT_source_index      activator_index                                    0.080 -0.12  0.31 4.35e-01 0.696000       97
+43:               RAS_supply_vs_activator     AGT_source_index       integrin_index                                    0.025 -0.20  0.25 8.19e-01 0.819000       89
+44:               RAS_supply_vs_activator     AGT_source_index latent_complex_index                                    0.083 -0.12  0.29 4.29e-01 0.696000       94
+45:               RAS_supply_vs_activator     processing_index Peri_activator_index                                    0.100 -0.10  0.30 3.24e-01 0.696000      100
+46:               RAS_supply_vs_activator     processing_index      activator_index                                    0.047 -0.16  0.23 6.50e-01 0.743000       97
+47:               RAS_supply_vs_activator     processing_index       integrin_index                                    0.051 -0.15  0.26 6.33e-01 0.743000       91
+48:               RAS_supply_vs_activator     processing_index latent_complex_index                                    0.134 -0.08  0.33 2.06e-01 0.696000       91
+                                   family                 from                   to                             given    rho    lo    hi        p       BH n_donors
+                                   <char>               <char>               <char>                            <char>  <num> <num> <num>    <num>    <num>    <int>
+
+Reproducibility information:
+R version 4.5.3 (2026-03-11)
+Platform: x86_64-conda-linux-gnu
+Running under: CachyOS
+
+Matrix products: default
+BLAS/LAPACK: /home/kynon/micromamba/envs/fig5_r/lib/libopenblasp-r0.3.34.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8        LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8    LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: America/Chicago
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] lme4_2.0-6          Matrix_1.7-5        data.table_1.18.6.1 optparse_1.8.2     
+
+loaded via a namespace (and not attached):
+ [1] lattice_0.23-1    splines_4.5.3     R.utils_2.13.0    Rdpack_2.6.6      R.methodsS3_1.8.2 nloptr_2.2.1      grid_4.5.3        reformulas_0.4.4  compiler_4.5.3    R.oo_1.27.1       boot_1.3-32       rbibutils_2.4.1  
+[13] tools_4.5.3       nlme_3.1-170      minqa_1.2.8       Rcpp_1.1.2        MASS_7.3-66      
