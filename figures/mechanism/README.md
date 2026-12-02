@@ -30,7 +30,7 @@ The narrative arc the figures deliver:
 |---|---|---|
 | `figure_pericyte_layer.{pdf,svg,png}` | **Main Fig — pericyte layer (where → what/why).** Ties the localization "where AGTR1 is" to the state/continuum "what/why" on one shared UMAP, with the four-lens subcluster reversal as the linchpin. Self-contained (no vector-editor assembly needed). | `pericyte_layer_figure.R` |
 | `figure_ccc_nichenet.{pdf,svg,png}` | **Main Fig — niche signaling.** Who signals to pericytes and what programs those signals drive. | `manuscript_mechanism_figure.R` |
-| `figure_ras_circuit.{pdf,svg,png}` | **Main Fig 5 — the pericyte as the AT1R-responsive node of a distributed lung RAS.** RAS DAG annotated from data; niche-affinity decomposition; donor-level RAS covariance network; AT1R-response programme on the continuum; basement-membrane vs fibrillar consequence; incoming and outgoing pericyte communication. Built by the `ras_circuit/` module. | `ras_circuit_figure.R` |
+| `figure_ras_circuit.{pdf,svg,png}` | **Main Fig 5 — the pericyte as the AT1R-responsive node of a distributed lung RAS.** RAS DAG annotated from data; niche-affinity decomposition; AT1R-response programme on the continuum; basement-membrane vs fibrillar consequence; incoming and outgoing pericyte communication. The donor-level RAS covariance forest moved to `figure_pericyte_programs` (H) on 2026-12-02. Built by the `ras_circuit/` module. | `ras_circuit_figure.R` |
 
 > **`figure_mechanism_main` was retired on 2026-09-22.** It was the donor-level disease
 > phenotype (niche-stability index, injury-stromal score and AT1R–AT2R balance by disease
@@ -187,19 +187,28 @@ raw row alone would invite exactly the reading D refutes. Together: where *AGTR1
 it is a compartment label not a state marker (D), and how the compartment is organized along the
 basement-membrane axis (E–F).
 
-### `figure_pericyte_programs` — Composite of the pericyte-program panels (manuscript Figure 2, Nov 2026 layout)
+### `figure_pericyte_programs` — Composite of the pericyte-program panels (manuscript Figure 2, Dec 2026 layout)
 
-Written by `figures/_h/pericyte_programs_composite.R` (2026-11-21). It draws no panel of its
-own: each source script is evaluated with its `save_fig()` calls skipped and the named panel
-objects are assembled, so a panel cannot drift from its source figure.
+Written by `figures/_h/pericyte_programs_composite.R` (2026-11-21; relaid out 2026-12-02). It
+draws no panel of its own: each source script is evaluated with its `save_fig()` calls skipped
+and the named panel objects are assembled, so a panel cannot drift from its source figure.
+Since 2026-12-02 it is also run by `step_figures.sh`, after the three source scripts.
 
 | Panel | Source script | Object | Content |
 |---|---|---|---|
-| A–C | `pericyte_layer_figure.R` | `pA`, `pB`, `pC` | subcluster, *AGTR1* expression and dominant-program UMAPs |
+| A | `pericyte_layer_figure.R` | `pA` | subcluster UMAP |
+| B | `pericyte_layer_figure.R` | `pC` | dominant-program UMAP |
+| C | `pericyte_layer_figure.R` | `pB` | *AGTR1* expression UMAP |
 | D | `pericyte_layer_figure.R` | `pE` | diffusion pseudotime UMAP |
 | E | `continuum_stability_figure.R` | `pB` | donor-level ρ across the 18 parameter settings |
-| F | `continuum_stability_figure.R` | `pC` | donor-level ρ after re-rooting (columns are root cells) |
-| G | `ras_circuit_figure.R` | `pC` | DAG-restricted partial Spearman correlations |
+| F | `continuum_stability_figure.R` | `pC` | donor-level ρ after re-rooting (columns are root cells; row labels dropped because they repeat E's, x title "Alternative root") |
+| G | `ras_circuit_figure.R` | `pDAG` | the fitted DAG, drawn from the same rows as H: solid = permitted edge, dashed = expected null, vermillion = BH < 0.05 |
+| H | `ras_circuit_figure.R` | `pC` | DAG-restricted partial Spearman correlations |
+
+Changes of 2026-12-02 (collaborator review of the 26 Nov combined figures): B and C swapped so
+the programs come first, as the Results cite them; F moved up beside E so D–F share a row; G
+added beside the edge forest. The forest is no longer drawn in `figure_ras_circuit`, so this is
+its only appearance.
 
 The layout reproduces the composite the collaborator assembled by hand (combined-figures PDF,
 2026-11-15). Her panel D carried the superseded pseudotime root (vascular-stabilizing cells at
@@ -210,6 +219,21 @@ median. Legends for the individual panels are under their source figures. A 300 
 (`figure_pericyte_programs.300dpi.png`) is written beside the standard 350 dpi export.
 
 ### `figure_ccc_nichenet` — Niche signaling drives pericyte target programs
+
+**Changes of 2026-12-02.** *AGT* is set in bold on the ligand axis of A–C (`bold_labels()` in
+`_fig_common.R`), replacing the arrows of the hand-assembled draft. A new full-width panel E
+(`figures/_h/tgfb_convergence_panel.R`) shows the angiotensin II–response program against each
+pericyte TGF-β readout (214 donor × state units, 95 donors; mixed model as
+`ras_circuit/_h/15`), read against two kinds of 1,000 matched controls: matched response
+signatures (`tgfb_angii_coupling.tsv`) and matched TGF-β readouts (`tgfb_null_single.tsv`,
+outcome = response). Only the SMAD3 regulon exceeds both (empirical *P* = 0.001 and 0.012);
+PROGENy TGF-β and SMAD2 exceed only the first; the SMAD-proximal panel and the pruned Hallmark
+set do not exceed the second. The immediate-early arm (*JUNB*, *ID1–3*, *CCN1*, *CCN2*,
+*CDKN1A*) is drawn apart as an activation control (it exceeds both; see
+`writings/BM_SUMMARY.md` on why it is read as dissociation/activation, not TGF-β). Panel E
+replaces the target-overlap reading of `agt_axis` block C, which found *AGT*'s predicted
+targets atypically *dissimilar* to *TGFB1*/*TGFB2*'s and cannot support a convergence panel.
+The figure is now 9.2 × 10.0 in.
 
 #### Manuscript legend (submission version, 2026-10-06)
 
@@ -347,6 +371,12 @@ subcluster→program merge and the program grouping are legible. Cluster→progr
 the canonical `state_program_map.tsv` used throughout the analysis.
 
 ### `figure_ras_circuit` (Figure 5) — The pulmonary renin–angiotensin system is assembled across cells, and the pericyte *response* couples to matrix and neighbours
+
+**Layout change, 2026-12-02.** Panel C (the edge forest) is no longer drawn here: it is
+manuscript Figure 2H, beside a compact drawing of the same graph (2G; object `pDAG`), and
+showing it twice would repeat it. The script still builds it for the Figure 2 composite. The
+panels of this figure are now A (DAG), B (affinity), C (AT1R response), D (matrix,
+full width) and E (communication); in the legends below, read D, E and F as C, D and E.
 
 #### Manuscript legend (submission version, 2026-10-06)
 

@@ -7,8 +7,9 @@
 ## 2026-09-10. No in-panel titles; interpretation lives in the README legends.
 ## ASCII only inside text (cairo_pdf mangles rho/beta glyphs).
 ##
-## Layout: A spans the top row (the schematic needs the width), then B|C, D|E and
-## F. Panel A's coordinates are RECOMPUTED here, because the stored x/y are a logical
+## Layout: A spans the top row (the schematic needs the width), then B|C, D and
+## E. The edge forest pC and the compact graph pDAG are built here but drawn in the
+## manuscript's Figure 2 (G, H; pericyte_programs_composite.R). Panel A's coordinates are RECOMPUTED here, because the stored x/y are a logical
 ## ordering and collide when drawn at page width; the drawing order of the nodes is a
 ## layout decision and lives here, while the graph itself and the estimates that
 ## annotate its edges come from 07 and 11 respectively.
@@ -142,7 +143,7 @@ AGAINST <- OKABE[4]
 KEY <- data.table(
     style = c("supported", "tested_null", "prior", "inferred", "bar", "against"),
     lab = c("supported estimate", "tested, null", "conversion, not estimable",
-            "ligand inference (F)", "antagonistic (prior)", "estimate against prior"),
+            "ligand inference (E)", "antagonistic (prior)", "estimate against prior"),
     kx = c(1.0, 5.6, 10.2, 1.0, 5.6, 10.2), ky = rep(c(-4.05, -4.65), each = 3))
 KEY[, `:=`(kx1 = kx + 0.55, lkx = kx + 0.72)]
 key_seg <- function(st, ...) geom_segment(data = KEY[style == st],
@@ -256,6 +257,81 @@ pC <- ggplot(ed, aes(partial_rho, lab)) +
                        legend.key.size = unit(3, "mm"),
                        plot.caption = element_text(size = 5.5, hjust = 0))
 
+## ================ Figure 2G: the graph whose edges pC tests ======================
+## A compact drawing of the fitted DAG (07.ras_network.R), placed beside pC in the
+## Figure 2 composite (pericyte_programs_composite.R). It is built from the SAME rows
+## as pC, so every edge in pC is drawn here and nothing else is: solid = an edge the
+## graph permits, dashed = a relation it implies to be absent (expected null), and
+## colour = the BH result in pC. No numbers; pC carries them. The full annotated
+## circuit, with cell types and latent peptides, stays in panel A of this figure.
+## Coordinates are a layout decision: inputs left, pericyte nodes, the response, the
+## programmes, then the endothelial readout.
+DXY <- data.table(matrix(byrow = TRUE, ncol = 3, c(
+    "VSMC_AGT", 0, 3.35,          "AGT_source_index", 0, 2.25,
+    "processing_index", 0, 1.0,   "Mast_CMA1", 0, -0.9,
+    "Peri_AGTR1", 1.75, 3.05,     "Peri_ACE2", 1.75, 0.0,
+    "Peri_AT1R_response", 3.35, 1.5,
+    "contractile", 5.0, 3.35,     "inflammatory", 5.0, 2.6,
+    "activated_migratory", 5.0, 1.8, "BM_minus_FIB", 5.0, 0.0,
+    "EC_readout", 6.65, 0.75)))
+setnames(DXY, c("node", "x", "y")); DXY[, c("x", "y") := lapply(.SD, as.numeric),
+                                        .SDcols = c("x", "y")]
+DLAB <- c(VSMC_AGT = "VSMC AGT", AGT_source_index = "AGT source",
+          processing_index = "ACE/chymase", Mast_CMA1 = "Mast CMA1",
+          Peri_AGTR1 = "Pericyte\nAGTR1", Peri_ACE2 = "Pericyte\nACE2",
+          Peri_AT1R_response = "AT1R\nresponse", contractile = "Contractile",
+          inflammatory = "Inflammatory", activated_migratory = "Activated/\nmigratory",
+          BM_minus_FIB = "BM -\nfibrillar", EC_readout = "EC barrier")
+dn <- unique(c(ed$from, ed$to))
+if (length(setdiff(dn, DXY$node)))
+    stop("DAG panel has no position for: ", paste(setdiff(dn, DXY$node), collapse = ", "))
+DXY <- DXY[node %in% dn]
+DXY[, lab := DLAB[node]]
+## Approximate label-box half sizes in data units at the composite's panel size
+## (about 4.3 x 3.4 in), so arrows stop at the box edge rather than under it.
+DXY[, `:=`(hw = (vapply(strsplit(lab, "\n"), function(s) max(nchar(s)), 1L) * 0.09 + 0.16) / 2,
+           hh = (lengths(strsplit(lab, "\n")) * 0.175 + 0.14) / 2)]
+de <- ed[, .(from, to, family, sig = p_BH < 0.05)]
+de <- merge(de, DXY[, .(node, x0 = x, y0 = y, hw0 = hw, hh0 = hh)], by.x = "from", by.y = "node")
+de <- merge(de, DXY[, .(node, x1 = x, y1 = y, hw1 = hw, hh1 = hh)], by.x = "to", by.y = "node")
+## Clip each straight edge where it leaves the source box and enters the target box.
+clip_t <- function(hw, hh, dx, dy) pmin(hw / pmax(abs(dx), 1e-9), hh / pmax(abs(dy), 1e-9))
+de[, `:=`(dx = x1 - x0, dy = y1 - y0)]
+de[, `:=`(t0 = clip_t(hw0 + 0.05, hh0 + 0.05, dx, dy),
+          t1 = 1 - clip_t(hw1 + 0.07, hh1 + 0.07, dx, dy))]
+de[, `:=`(xs = x0 + t0 * dx, ys = y0 + t0 * dy, xe = x0 + t1 * dx, ye = y0 + t1 * dy)]
+de[, kind := fifelse(family == "allowed", "DAG edge", "Expected null")]
+DCAP <- data.table(x = c(0, 1.75, 3.35, 5.0, 6.65), y = 4.05,
+                   cap = c("Substrate and\nprocessing", "Pericyte", "Response",
+                           "Programs", "Endothelium"))
+DKEY <- data.table(x = c(-0.2, 2.35, 4.55), y = -1.75,
+                   col = c(OKABE[4], "grey55", "grey55"),
+                   lty = c("solid", "solid", "dashed"),
+                   lab = c("Edge, BH < 0.05", "Edge, n.s.", "Expected null"))
+arrow_d <- arrow(length = unit(1.5, "mm"), type = "closed")
+pDAG <- ggplot() +
+    geom_segment(data = de[kind == "Expected null"],
+                 aes(xs, ys, xend = xe, yend = ye, colour = sig), linewidth = 0.35,
+                 linetype = "dashed", arrow = arrow_d) +
+    geom_segment(data = de[kind == "DAG edge"],
+                 aes(xs, ys, xend = xe, yend = ye, colour = sig), linewidth = 0.5,
+                 arrow = arrow_d) +
+    scale_colour_manual(values = c(`TRUE` = OKABE[4], `FALSE` = "grey55"), guide = "none") +
+    geom_label(data = DXY, aes(x, y, label = lab), size = 2.3, lineheight = 0.88,
+               fill = "white", colour = "grey10", label.size = 0.2,
+               label.padding = unit(0.7, "mm")) +
+    geom_text(data = DCAP, aes(x, y, label = cap), size = 2.1, fontface = "italic",
+              colour = "grey40", lineheight = 0.85) +
+    geom_segment(data = DKEY, aes(x, y, xend = x + 0.45, yend = y), colour = DKEY$col,
+                 linetype = DKEY$lty, linewidth = 0.45, arrow = arrow(length = unit(1.2, "mm"),
+                                                                       type = "closed")) +
+    geom_text(data = DKEY, aes(x + 0.55, y, label = lab), hjust = 0, size = 2.1,
+              colour = "grey25") +
+    scale_x_continuous(expand = expansion(add = c(0.55, 0.65))) +
+    scale_y_continuous(expand = expansion(add = c(0.25, 0.25))) +
+    coord_cartesian(clip = "off") +
+    theme_void(base_size = 8)
+
 ## =========================== D: AT1R response ====================================
 arb <- read_req(SD("at1r_vs_agtr1_count.tsv"))[model %in% c("NB GLMM", "Poisson+OLRE") &
                                                  spec == "primary"]
@@ -358,9 +434,14 @@ f2 <- ggplot(tp, aes(z, row)) +
 pF <- f1 + f2 + plot_layout(widths = c(1, 1.45))
 
 ## ============================ assemble Figure 5 ==================================
-## pF is two plots; wrap it so patchwork tags it once as panel F, not F and G.
-fig <- wrap_elements(full = pA) / (pB | pC) / (pD | pE) / wrap_elements(full = pF) +
-    plot_layout(heights = c(1.85, 0.95, 0.9, 1.45)) +
+## pF is two plots; wrap it so patchwork tags it once, not twice.
+## pC (the edge forest) is NOT in this figure: since 2026-12-02 it is Figure 2H of the
+## manuscript, beside the compact graph pDAG (Figure 2G), and showing it here too would
+## repeat it. It is still built above because the Figure 2 composite takes it from this
+## script. Panels are therefore A (DAG), B (affinity), C (AT1R response), D (matrix)
+## and E (communication).
+fig <- wrap_elements(full = pA) / (pB | pD) / pE / wrap_elements(full = pF) +
+    plot_layout(heights = c(1.85, 0.95, 0.62, 1.45)) +
     plot_annotation(tag_levels = "A") &
     theme(plot.tag = element_text(face = "bold", size = 10))
 save_fig("figure_ras_circuit", fig, 7.2, 10.3)

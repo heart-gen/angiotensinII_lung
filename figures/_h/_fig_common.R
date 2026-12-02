@@ -151,6 +151,15 @@ require_programs <- function(present, expected, panel) {
     invisible(TRUE)
 }
 
+## Discrete-axis labels with selected entries in bold, e.g.
+##     scale_y_discrete(labels = bold_labels("AGT"))
+## Each label becomes a plotmath expression holding the label as a string constant, so
+## gene names are never parsed (a hyphen or a leading digit would break parse()).
+bold_labels <- function(targets) function(x) {
+    as.expression(lapply(as.character(x), function(l)
+        if (l %in% targets) bquote(bold(.(l))) else bquote(.(l))))
+}
+
 fmt_p <- function(p) if (p < 1e-3) sprintf("P = %.1e", p) else sprintf("P = %.3f", p)
 
 ## Spearman rho annotation, e.g. "rho = 0.54, P = 4.4e-09"

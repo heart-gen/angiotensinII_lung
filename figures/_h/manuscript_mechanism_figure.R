@@ -533,6 +533,10 @@ lt_f <- P("cell_communication", "_m", "nichenet", paste0("ligand_target_links_",
 fr_f <- P("cell_communication", "_m", "expressed_fraction_per_group.tsv.gz")
 if (all(file.exists(c(la_f, lt_f, fr_f)))) {
     TGF <- c("TGFB1", "TGFB2", "TGFB3", "CCN1", "CCN2")
+    ## AGT is set in bold on the ligand axis of A-C (collaborator request, 2026-12-02; it
+    ## replaces the arrows of the hand-assembled draft). Bold marks the ligand the paper
+    ## is about; it is not a statistical highlight, and the TGF-beta colour of A is kept.
+    AGT_BOLD <- "AGT"
     ## Exclude the three prior-network non-ligands BEFORE the top-15 cut, so panel A
     ## keeps 15 real ligands (NON_LIGANDS / drop_non_ligands live in _fig_common.R).
     la <- drop_non_ligands(fread(la_f)) %>% slice_max(aupr_corrected, n = 15)
@@ -545,6 +549,7 @@ if (all(file.exists(c(la_f, lt_f, fr_f)))) {
         geom_segment(aes(x = 0, xend = aupr_corrected, yend = test_ligand), linewidth = 0.5) +
         geom_point(size = 1.9) +
         scale_colour_manual(values = c(`TRUE` = "#D55E00", `FALSE` = "#0072B2"), guide = "none") +
+        scale_y_discrete(labels = bold_labels(AGT_BOLD)) +
         labs(x = "Ligand activity (AUPR corrected)", y = NULL) + theme_ms()
 
     ## cB: ligand -> target regulatory potential heatmap
@@ -557,6 +562,7 @@ if (all(file.exists(c(la_f, lt_f, fr_f)))) {
     cB <- ggplot(lt, aes(target, ligand, fill = weight)) +
         geom_tile(colour = "white", linewidth = 0.2) +
         scale_fill_gradient(low = "#FDE0DD", high = "#7A0177", name = "Regulatory\npotential") +
+        scale_y_discrete(labels = bold_labels(AGT_BOLD)) +
         labs(x = "Predicted target gene", y = NULL) + theme_ms() +
         theme(axis.text.x = element_text(angle = 60, hjust = 1, size = 5.5),
               panel.grid = element_blank(), legend.position = "right",
@@ -576,6 +582,7 @@ if (all(file.exists(c(la_f, lt_f, fr_f)))) {
         geom_point() +
         scale_size_area(max_size = 3.2, name = "Fraction\nexpressing") +
         scale_colour_viridis_c(option = "magma", direction = -1, guide = "none") +
+        scale_y_discrete(labels = bold_labels(AGT_BOLD)) +
         labs(x = NULL, y = NULL) + theme_ms() +
         theme(axis.text.x = element_text(angle = 45, hjust = 1, size = 5.5),
               legend.position = "right", legend.key.size = unit(3, "mm"),
@@ -634,13 +641,20 @@ if (all(file.exists(c(la_f, lt_f, fr_f)))) {
             theme_ms()
     }
 
-    ## layout: (A + B) / (C + D), with C = 2/3 and D = 1/3 of the bottom row
+    ## cE: the Ang II-response program against pericyte TGF-beta activity, each read
+    ## against matched controls (figures/_h/tgfb_convergence_panel.R). Measured in these
+    ## donors, unlike the prior-network predictions of A and B.
+    source("../_h/tgfb_convergence_panel.R")
+    cE <- tgfb_convergence_panel(P("ras_circuit", "_m", "stats_data"))
+
+    ## layout: (A + B) / (C + D) / E, with C = 2/3 and D = 1/3 of the middle row and E
+    ## across the full width
     row2 <- if (!is.null(cD)) (cC + cD + plot_layout(widths = c(2, 1))) else cC
-    figA <- (cA + cB + plot_layout(widths = c(1, 2.1))) / row2 +
-        plot_layout(heights = c(1, 1)) +
+    figA <- (cA + cB + plot_layout(widths = c(1, 2.1))) / row2 / cE +
+        plot_layout(heights = c(1, 1, 0.8)) +
         plot_annotation(tag_levels = "A") &
         theme(plot.tag = element_text(face = "bold", size = 10))
-    save_fig("figure_ccc_nichenet", figA, 9.2, 7.4)
+    save_fig("figure_ccc_nichenet", figA, 9.2, 10.0)
 }
 
 ## NOTE: `figureS_cogaps_transfer` used to be built here. It was retired on

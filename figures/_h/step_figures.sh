@@ -75,6 +75,12 @@ log_message "**** Figure 5 + S18: RAS circuit (ras_circuit/_m) ****"
 Rscript ../_h/ras_circuit_figure.R
 if [ $? -ne 0 ]; then log_message "Error: RAS-circuit figure failed"; exit 1; fi
 
+## Manuscript Figure 2 re-evaluates the pericyte-layer, continuum and RAS-circuit
+## scripts for their panel objects, so it runs after all three.
+log_message "**** Manuscript Figure 2 composite (pericyte programs) ****"
+Rscript ../_h/pericyte_programs_composite.R
+if [ $? -ne 0 ]; then log_message "Error: Figure 2 composite failed"; exit 1; fi
+
 ## Manifest last: it records which supplements actually exist on disk.
 log_message "**** Panel manifest ****"
 Rscript ../_h/assemble_mechanism_figures.R
